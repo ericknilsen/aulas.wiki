@@ -67,7 +67,11 @@ O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/se
 
 2) Selecione o projeto cliente e crie um novo Web Service Client
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap09.png)
+
 3) Selecione o serviço top down, insira o endereço do WSDL em service definition e selecione Apache CXF 2.x em web service runtime
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap10.png)
 
 4) Adicione uma classe para acessar os métodos do serviço
 
