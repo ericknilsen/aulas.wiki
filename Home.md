@@ -1,1 +1,1 @@
-Welcome to the aulas wiki!
+Neste espaço são disponibilizados códigos-fonte de projetos e manuais utilizados nas disciplinas lecionadas pelo professor Erick Nilsen Pereira de Souza.
