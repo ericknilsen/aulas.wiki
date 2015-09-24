@@ -53,3 +53,35 @@ public class HelloService {
 
 5) Acesse [http://localhost:8080/WSProj/services](http://localhost:8080/WSProj/services) para ver a listagem dos servços. 
 O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/services/HelloServicePort?wsdl](http://localhost:8080/WSProj/services/HelloServicePort?wsdl)
+
+
+### Criando um cliente para consumir o serviço
+
+1) Crie um Dynamic Web Project
+
+2) Selecione o projeto cliente e crie um novo Web Service Client
+
+3) Selecione o serviço top down, insira o endereço do WSDL em service definition e selecione Apache CXF 2.x em web service runtime
+
+4) Adicione uma classe para acessar os métodos do serviço
+
+```java
+import org.apache.cxf.interceptor.LoggingInInterceptor;
+import org.apache.cxf.interceptor.LoggingOutInterceptor;
+import org.apache.cxf.jaxws.JaxWsProxyFactoryBean;
+
+import br.unifor.t017.ws.HelloService;
+
+public class Main {
+    public static void main(String[] args) {
+          JaxWsProxyFactoryBean factory = new JaxWsProxyFactoryBean();
+
+          factory.setServiceClass(HelloService.class);
+          factory.setAddress("http://localhost:8080/WSProj/services/HelloServicePort?wsdl");
+          factory.getInInterceptors().add(new LoggingInInterceptor());
+          factory.getOutInterceptors().add(new LoggingOutInterceptor());
+          HelloService client = (HelloService) factory.create();
+          System.out.println(client.hello("Mundo")); 
+    }
+}
+```
