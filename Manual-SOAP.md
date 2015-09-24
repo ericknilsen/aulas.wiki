@@ -13,8 +13,8 @@
 
 ### Criando o serviço
 
-1. Crie um Dynamic Web Project 
-2. Crie a classe br.unifor.t017.ws.HelloService
+3. Crie um Dynamic Web Project 
+4. Crie a classe br.unifor.t017.ws.HelloService
 
 ```java
 package br.unifor.t017.ws;
@@ -30,8 +30,11 @@ public class HelloService {
 }
 ```
 
-3. Transforme a classe HelloService.java em um serviço Web
+5. Transforme a classe HelloService.java em um serviço Web
 
 * Botão direito em cima da classe => Web Services => Create Web Service
 * Selecione Web service runtime 
+
+* Troque para Apache CXF 2.x
+* Selecione o JBOSS
 
