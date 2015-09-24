@@ -2,7 +2,7 @@
 
 ### Configurando o ambiente
 
-1) Baixe o Apache CXF 2.4.2
+1) Baixe o Apache [CXF 2.4.2](http://archive.apache.org/dist/cxf/2.4.2/apache-cxf-2.4.2.zip)
 
 2) Descompacte o arquivo
 
@@ -59,6 +59,12 @@ O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/se
 
 1) Crie um Dynamic Web Project
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap07.png) 
+
+1.1) O cliente deve estar em um projeto EAR diferente do serviço
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap08.png) 
+
 2) Selecione o projeto cliente e crie um novo Web Service Client
 
 3) Selecione o serviço top down, insira o endereço do WSDL em service definition e selecione Apache CXF 2.x em web service runtime
@@ -84,4 +90,18 @@ public class Main {
           System.out.println(client.hello("Mundo")); 
     }
 }
+```
+
+
+A saída deve ser algo parecido com:
+
+```
+ID: 1
+Response-Code: 200
+Encoding: UTF-8
+Content-Type: text/xml;charset=UTF-8
+Headers: {Content-Length=[215], content-type=[text/xml;charset=UTF-8], Date=[Mon, 21 Sep 2015 17:19:11 GMT], Server=[Apache-Coyote/1.1]}
+Payload: <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:helloResponse xmlns:ns2="http://ws.t017.unifor.br/"><return>Hello Mundo!</return></ns2:helloResponse></soap:Body></soap:Envelope>
+--------------------------------------
+Hello Mundo!
 ```
