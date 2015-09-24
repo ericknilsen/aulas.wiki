@@ -45,9 +45,11 @@ public class HelloService {
 * Troque para Apache CXF 2.x
 * Selecione o JBOSS
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap05.png) 
+
 4) A nova estrutura do projeto deve ser:
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap05.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap06.png) 
 
 5) Acesse [http://localhost:8080/WSProj/services](http://localhost:8080/WSProj/services) para ver a listagem dos servços. 
 O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/services/HelloServicePort?wsdl](http://localhost:8080/WSProj/services/HelloServicePort?wsdl)
