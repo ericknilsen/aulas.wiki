@@ -13,7 +13,11 @@
 
 ### Criando o serviço
 
-1) Crie um Dynamic Web Project 
+1) Crie um Dynamic Web Project
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap02.png) 
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap03.png) 
 
 2) Crie a classe br.unifor.t017.ws.HelloService
 
@@ -36,11 +40,14 @@ public class HelloService {
 * Botão direito em cima da classe => Web Services => Create Web Service
 * Selecione Web service runtime 
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap04.png) 
+
 * Troque para Apache CXF 2.x
 * Selecione o JBOSS
 
 4) A nova estrutura do projeto deve ser:
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap05.png) 
+
 5) Acesse [http://localhost:8080/WSProj/services](http://localhost:8080/WSProj/services) para ver a listagem dos servços. 
 O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/services/HelloServicePort?wsdl](http://localhost:8080/WSProj/services/HelloServicePort?wsdl)
-
