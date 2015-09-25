@@ -8,7 +8,7 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 1) Execute o [manual para a criação do ambiente de desenvolvimento](https://github.com/ericknilsen/aulas/wiki/Manual-Ambiente)
 
-2) Execute o manual para criação de um EJB
+2) Execute o [manual para criação de um EJB](https://github.com/ericknilsen/aulas/wiki/Manual-EJB)
 
 3) Execute o manual para a realização de persistência com JPA
 
