@@ -10,7 +10,7 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 2) Execute o [manual para criação de um EJB](https://github.com/ericknilsen/aulas/wiki/Manual-EJB)
 
-3) Execute o manual para a realização de persistência com JPA
+3) Execute o [manual para a realização de persistência com JPA](https://github.com/ericknilsen/aulas/wiki/Manual-JPA)
 
 4) Execute o [manual para a criação de um serviço REST](https://github.com/ericknilsen/aulas/wiki/Manual-REST) 
 
