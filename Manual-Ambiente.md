@@ -46,7 +46,11 @@ _$ javac -version_
 
 3) Identifique a versão do JBoss tools para o eclipse utilizado e clique em install.
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente01.png)
+
 4) Desmarque todas as opções e deixe apenas a opção JBossAS Tools marcada.
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente02.png)
 
 5) Aceite os termos e clique em Finish.
 
@@ -56,13 +60,21 @@ _$ javac -version_
 
 8) Marque a opção JBoss AS 7.1
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente03.png)
+
 9) Next -> Next
 
 10) Selecione a pasta descompactada do JBoss que você baixou e a versão do JRE instalado.
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente04.png)
+
 11) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente05.png)
+
 12) Clique em Administration Console e siga os passos solicitados para adicionar um usuário.
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente06.png)
 
 13) Abra o terminal e navegue para a pasta bin do JBoss. 
 _$ cd tools/jboss-eap-6.4/bin_
@@ -74,12 +86,35 @@ _$ ./add-user.sh_
 
 16) Digite login e senha:
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente07.png)
+
 login: xubuntu
 
 senha: xubuntu$1
 
 17) [Enter] -> yes -> yes
 
-18) Acesse novamente o endereço  o endereço http://localhost:8080/ e clique em Administration Console
+18) Acesse novamente o endereço  o endereço [http://localhost:8080/](http://localhost:8080/) e clique em Administration Console
 
 19) Digite o login e a senha cadastrados
+
+
+### Instalando o PostgreSQL e PgAdmin3
+
+1) Execute o comando para instalar o SGBD e o cliente
+
+_$ sudo apt-get install postgresql pgadmin3_ 
+
+2) Altere a senha do usuário padrão postgres
+
+_$ sudo -u postgres psql_ 
+
+_ALTER USER postgres WITH PASSWORD 'xubuntu';_
+
+_\q_ 
+
+3) Execute o PgAdmin3
+
+_$ pgadmin3_    
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente08.png)
