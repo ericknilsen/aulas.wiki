@@ -261,7 +261,7 @@ $scope.buscarEmpregado = function() {
    </div>          
    <button class="btn btn-primary" ng-click="buscarEmpregado()">
        Buscar</button>  
-</fieldset>        
+   </fieldset>        
        </div>          
        <div class="col-md-1">
           <div class="form-group">
@@ -277,3 +277,5 @@ $scope.buscarEmpregado = function() {
     </body>
 </html>
 ```
+
+4) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
