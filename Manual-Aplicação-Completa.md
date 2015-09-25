@@ -29,9 +29,9 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 ### Integrando Rest+EJB+JPA
 
-5) No projeto Rest:
+1) No projeto Rest:
 
-5.1) Crie a classe EmpregadoResource e implemente o código abaixo:
+1.1) Crie a classe EmpregadoResource e implemente o código abaixo:
 
 ```java
 package br.unifor.restful.resources;
@@ -68,7 +68,7 @@ public class EmpregadoResource {
 }
 ```
 
-5.2) Crie a classe EmpregadoVO utilizando a anotação @XmlRootElement para representar objetos JSON
+1.2) Crie a classe EmpregadoVO utilizando a anotação @XmlRootElement para representar objetos JSON
 
 ```java
 package br.unifor.restful.model;
@@ -86,7 +86,7 @@ public class EmpregadoVO {
 }
 ```
 
-5.3) Insira um provider para realizar a injeção de dependência via @EJB
+1.3) Insira um provider para realizar a injeção de dependência via @EJB
 
 ```java
 package br.unifor.restful.util;
@@ -119,7 +119,7 @@ public class EJBProvider implements InjectableProvider<EJB, Type> {
              try {            
                  Context ic = new InitialContext();
                       
-                final Object o = ic.lookup("java:global/ProjetoEAR/ModuloEJB/"+ejb.name());
+                 final Object o = ic.lookup("java:global/ProjetoEAR/ModuloEJB/"+ejb.name());
 
                  return new Injectable<Object>() {
                        public Object getValue() {
@@ -132,4 +132,148 @@ public class EJBProvider implements InjectableProvider<EJB, Type> {
             }
      }
 }
+```
+
+2) No módulo EJB:
+
+2.1) Implemente o método buscarEmpregado no MeuBean
+
+```java
+@Override
+public Empregado buscarEmpregado(Long id) {                    
+    return empregadoDAO.buscar(id);
+}
+```
+
+2.2) Implemente o método buscar no EmpregadoDAO
+
+```java
+public Empregado buscar(Long id) {
+    return manager.find(Empregado.class, id);        
+}
+```
+
+3) Teste o serviço acessando o endereço:
+
+[http://localhost:8080/ExemploRest/rest/empregado/1](http://localhost:8080/ExemploRest/rest/empregado/1)
+
+O resultado deve ser um objeto JSON que representa os dados do empregado com id=1
+
+_{"id":"1","nome":"Pedro"}_
+
+
+### Criando um cliente com AngularJS para consumir o serviço
+
+1) Execute o manual para a criação de uma aplicação AngularJS, criando os arquivos dentro da pasta WebContent do projeto Rest
+
+2) Crie o arquivo main.js na pasta js e insira o código abaixo para instanciar um módulo
+
+```javascript
+var app = angular.module('EmpregadoApp', []);
+```
+
+3) Crie o arquivo EmpregadoController.js na pasta js e insira o código abaixo para a criar um controlador e atualizar o modelo a partir de uma função
+
+```javascript
+app.controller('EmpregadoController', function($scope, $http) {    
+$scope.empregado = {};    
+$scope.buscarEmpregado = function() {                
+    $http.get('http://localhost:8080/ExemploRest/rest/empregado/'+
+       $scope.id).success(            
+            function(dados) {                                       
+                 $scope.empregado = dados;                
+            }
+        ).error(function(data,status,headers,config) {            
+            console.log("Erro ao buscar recurso");        
+        });
+};    
+});
+```
+
+4) Crie o arquivo empregado.html na pasta WebContent com o seguinte conteúdo
+
+```html
+<!doctype html>
+<html lang="pt" ng-app="EmpregadoApp">
+<head>
+    <meta charset="UTF-8">
+    <title>Empregado</title>        
+</head>
+<body ng-controller="EmpregadoController">
+    <form class="form-inline" name="formEmpregado">
+        ID Empregado: <input type="text" ng-model="id">
+        <button ng-click="buscarEmpregado()">Buscar</button>
+    </form>
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nome</th>                                
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>{{empregado.id}}</td>
+                <td>{{empregado.nome}}</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <script src="js/angular.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/EmpregadoController.js"></script>    
+</body>
+</html>
+```
+
+5) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
+
+
+### Adicionando layout ao cliente com Bootstrap
+
+1) Faça o download do Bootstrap
+
+2) Copie os arquivos baixados para a pasta WebContent do projeto Rest
+
+3) Altere o código do arquivo empregado.html para
+
+```html
+<!doctype html>
+<html lang="pt" ng-app="EmpregadoApp">
+ <head>
+    <meta charset="UTF-8">
+    <title>Empregado</title>    
+    <link rel="stylesheet" href="css/bootstrap.css">    
+ </head>
+ <body ng-controller="EmpregadoController">
+ <div class="jumbotron">
+     <div class="container">
+     <h3>Tela de empregado</h3>      
+   </div>
+ </div>
+
+ <form name="formEmpregado">        
+   <div class="col-md-1">  
+   <fieldset>            
+   <div class="form-group">
+   <label>ID</label>
+   <input type="text" ng-model="id" class="form-control">           
+   </div>          
+   <button class="btn btn-primary" ng-click="buscarEmpregado()">
+       Buscar</button>  
+</fieldset>        
+       </div>          
+       <div class="col-md-1">
+          <div class="form-group">
+          <label>Nome</label>        
+       {{empregado.nome}}
+       </div>
+   </div>
+ </form>
+    
+ <script src="js/angular.min.js"></script>
+ <script src="js/main.js"></script>
+ <script src="js/EmpregadoController.js"></script>    
+    </body>
+</html>
 ```
