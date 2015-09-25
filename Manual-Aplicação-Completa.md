@@ -164,7 +164,7 @@ _{"id":"1","nome":"Pedro"}_
 
 ### Criando um cliente com AngularJS para consumir o serviço
 
-1) Execute o manual para a criação de uma aplicação AngularJS, criando os arquivos dentro da pasta WebContent do projeto Rest
+1) Execute o [manual para a criação de uma aplicação AngularJS](https://github.com/ericknilsen/aulas/wiki/Manual-AngularJS), criando os arquivos dentro da pasta WebContent do projeto Rest
 
 2) Crie o arquivo main.js na pasta js e insira o código abaixo para instanciar um módulo
 
