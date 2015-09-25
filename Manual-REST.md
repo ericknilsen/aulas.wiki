@@ -66,3 +66,8 @@ public class HelloWorldResource {
    <param-value>false</param-value>
 </context-param>
 ```
+
+
+7) Inicie o servidor de aplicação e acesse o link abaixo para ver a saída
+
+[http://localhost:8080/ExemploRest/rest/helloworld](http://localhost:8080/ExemploRest/rest/helloworld) 
