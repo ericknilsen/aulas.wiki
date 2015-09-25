@@ -8,16 +8,16 @@
 
 3) Adicione a biblioteca em Window => Preferences
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap01.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap01.png)
 
 
 ### Criando o serviço
 
 1) Crie um Dynamic Web Project
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap02.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap02.png) 
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap03.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap03.png) 
 
 2) Crie a classe br.unifor.t017.ws.HelloService
 
@@ -40,16 +40,16 @@ public class HelloService {
 * Botão direito em cima da classe => Web Services => Create Web Service
 * Selecione Web service runtime 
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap04.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap04.png) 
 
 * Troque para Apache CXF 2.x
 * Selecione o JBOSS
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap05.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap05.png) 
 
 4) A nova estrutura do projeto deve ser:
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap06.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap06.png) 
 
 5) Acesse [http://localhost:8080/WSProj/services](http://localhost:8080/WSProj/services) para ver a listagem dos servços. 
 O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/services/HelloServicePort?wsdl](http://localhost:8080/WSProj/services/HelloServicePort?wsdl)
@@ -59,19 +59,19 @@ O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/se
 
 1) Crie um Dynamic Web Project
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap07.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap07.png) 
 
 1.1) O cliente deve estar em um projeto EAR diferente do serviço
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap08.png) 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap08.png) 
 
 2) Selecione o projeto cliente e crie um novo Web Service Client
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap09.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap09.png)
 
 3) Selecione o serviço top down, insira o endereço do WSDL em service definition e selecione Apache CXF 2.x em web service runtime
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/img/soap10.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/soap/soap10.png)
 
 4) Adicione uma classe para acessar os métodos do serviço
 
