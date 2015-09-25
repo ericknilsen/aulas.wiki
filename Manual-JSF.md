@@ -3,7 +3,13 @@
 
 1) Crie um Dynamic Web Project chamado MóduloWeb
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jsf/jsf01.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jsf/jsf02.png)
+
 1.1) Adicione o *.xhtml nos mapeamentos
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jsf/jsf03.png)
 
 2) Para testar as configurações, crie uma página chamada welcome.xhtml na pasta /WebContent, com o seguinte conteúdo
 
