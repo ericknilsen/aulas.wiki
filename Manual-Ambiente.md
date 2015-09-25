@@ -1,0 +1,85 @@
+## Manual: criando o ambiente de desenvolvimento
+
+O objetivo deste manual é descrever os passos para a criação do ambiente de desenvolvimento que será utilizado nas disciplinas ministradas pelo professor Erick Nilsen Pereira de Souza. O ambiente será criado em uma instância da Oracle VirtualBox rodando o Linux (Xubuntu), utilizando as seguintes ferramentas:
+
+* Eclipse
+* JDK
+* JBoss
+* PostgreSQL
+
+
+### Fazendo o download dos arquivos
+
+1) Faça o download do [Eclipse IDE for Java EE Developers](https://eclipse.org/downloads/) e descompacte o arquivo. Neste manual foi utilizado o Eclipse Luna SR2 (4.4.2) 32 bits.
+
+2) Faça o download do [JBoss](http://www.jboss.org/jbossas/downloads/). Neste manual foi utilizada a versão 7.1.
+
+
+### Instalando o JDK
+
+1) Adicione o repositório do Web Upd8:
+
+_$ sudo add-apt-repository ppa:webupd8team/java_
+
+2) Atualize a lista de pacotes disponíveis:
+
+_$ sudo apt-get update_
+
+3) Finalmente, instale o pacote do JDK 7:
+
+_$ sudo apt-get install oracle-java7-installer_
+
+4) Para verificar se a instalação funcionou, verifique a versão do JDK com o seguinte comando:
+
+_$ java -version_
+
+5) Você também pode verificar a versão do compilador:
+
+_$ javac -version_
+
+
+### Instalando o JBoss
+
+1) Abra o eclipse, clique na aba Help e, em seguida, em Eclipse Marketplace.
+
+2) Pesquise pelo termo “JBoss tools”.
+
+3) Identifique a versão do JBoss tools para o eclipse utilizado e clique em install.
+
+4) Desmarque todas as opções e deixe apenas a opção JBossAS Tools marcada.
+
+5) Aceite os termos e clique em Finish.
+
+6) Reinicie o eclipse conforme solicitado.
+
+7) Na aba Servers, clique com o botão direito e, em seguida, em New -> Server.
+
+8) Marque a opção JBoss AS 7.1
+
+9) Next -> Next
+
+10) Selecione a pasta descompactada do JBoss que você baixou e a versão do JRE instalado.
+
+11) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
+
+12) Clique em Administration Console e siga os passos solicitados para adicionar um usuário.
+
+13) Abra o terminal e navegue para a pasta bin do JBoss. 
+_$ cd tools/jboss-eap-6.4/bin_
+
+14) Execute o shell-script add-user.sh
+_$ ./add-user.sh_ 
+
+15) Escolha o tipo a) Management User
+
+16) Digite login e senha:
+
+login: xubuntu
+
+senha: xubuntu$1
+
+17) [Enter] -> yes -> yes
+
+18) Acesse novamente o endereço  o endereço http://localhost:8080/ e clique em Administration Console
+
+19) Digite o login e a senha cadastrados
