@@ -1,6 +1,6 @@
 ## Manual: criando uma aplicação com AngularJS
 
-1) Crie uma estrutura de diretórios (e.g. ExemploAngularJS/js) e copie para a pasta js o arquivo angular.min.js
+1) Crie uma estrutura de diretórios (e.g. ExemploAngularJS/js) 
 
 2) Abra o Sublime Text e importe o diretório criado
 
@@ -24,7 +24,7 @@ app.controller('HelloController', function($scope) {
 
 5) Crie o arquivo index.html na pasta ExemploAngularJS com o seguinte conteúdo
 
-```javascript
+```html
 <!doctype html>
 <html lang="pt" ng-app="Hello">
 <head>
