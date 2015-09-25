@@ -6,13 +6,13 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 ### Configurações Iniciais
 
-1) Execute o manual para a criação do ambiente de desenvolvimento
+1) Execute o [manual para a criação do ambiente de desenvolvimento](https://github.com/ericknilsen/aulas/wiki/Manual-Ambiente)
 
 2) Execute o manual para criação de um EJB
 
 3) Execute o manual para a realização de persistência com JPA
 
-4) Execute o manual para a criação de um serviço RESTfull 
+4) Execute o [manual para a criação de um serviço REST](https://github.com/ericknilsen/aulas/wiki/Manual-REST) 
 
 4.1) Associe o projeto Rest ao EAR criado no passo 2
 
