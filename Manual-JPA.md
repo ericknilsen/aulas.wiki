@@ -7,6 +7,9 @@
 
 2) Conecte-se ao SGBD e crie um banco de dados
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa01.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa02.png)
 
 ### Configurando um datasource
 
@@ -18,15 +21,27 @@
 
 4) Insira as credenciais de acesso e clique em Administration Console
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa03.png)
+
 5) Clique em Datasources para adicionar um novo
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
 6) Clique em Add e informe o nome e o nome JNDI
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa05.png)
+
 7) Selecione o driver JDBC utilizado
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa06.png)
 
 8) Informe os dados da conexão e realize um teste
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa07.png)
+
 9) Habilite o datasource criado
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
 
 
 ### Testando uma aplicação
