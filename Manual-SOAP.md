@@ -99,7 +99,7 @@ public class Main {
 
 A saída deve ser algo parecido com:
 
-```
+```xml
 ID: 1
 Response-Code: 200
 Encoding: UTF-8
