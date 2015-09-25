@@ -103,18 +103,18 @@ import br.unifor.entity.Empregado;
 @Stateless
 public class MeuBean implements MeuBeanRemote {
     
-@EJB
-private EmpregadoDAO empregadoDAO;
+    @EJB
+    private EmpregadoDAO empregadoDAO;
     
-@Override
-public String helloWorld() {
-          return "Hello world";
-}
+    @Override
+    public String helloWorld() {
+        return "Hello world";
+    }
 
-@Override
-public void inserirEmpregado(Empregado empregado) {
-empregadoDAO.insere(empregado);        
-        }
+    @Override
+    public void inserirEmpregado(Empregado empregado) {
+        empregadoDAO.insere(empregado);        
+    }
 
 }
 ```
