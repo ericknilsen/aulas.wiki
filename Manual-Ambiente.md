@@ -1,6 +1,6 @@
 ## Manual: criando o ambiente de desenvolvimento
 
-O objetivo deste manual é descrever os passos para a criação do ambiente de desenvolvimento que será utilizado nas disciplinas ministradas pelo professor [Erick Souza](lattes.cnpq.br/8320305785824832). O ambiente será criado em uma instância da Oracle VirtualBox rodando o Linux (Xubuntu), utilizando as seguintes ferramentas:
+O objetivo deste manual é descrever os passos para a criação do ambiente de desenvolvimento que será utilizado nas disciplinas ministradas pelo professor [Erick Souza](http://lattes.cnpq.br/8320305785824832). O ambiente será criado em uma instância da Oracle VirtualBox rodando o Linux (Xubuntu), utilizando as seguintes ferramentas:
 
 * Eclipse
 * JDK
