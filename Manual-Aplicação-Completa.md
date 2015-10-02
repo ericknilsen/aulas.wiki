@@ -219,7 +219,7 @@ $scope.buscarEmpregado = function() {
         </tbody>
     </table>
     
-    <script src="js/angular.min.js"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
     <script src="js/main.js"></script>
     <script src="js/EmpregadoController.js"></script>    
 </body>
@@ -243,7 +243,8 @@ $scope.buscarEmpregado = function() {
  <head>
     <meta charset="UTF-8">
     <title>Empregado</title>    
-    <link rel="stylesheet" href="css/bootstrap.css">    
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">    
+
  </head>
  <body ng-controller="EmpregadoController">
  <div class="jumbotron">
@@ -271,7 +272,7 @@ $scope.buscarEmpregado = function() {
    </div>
  </form>
     
- <script src="js/angular.min.js"></script>
+ <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
  <script src="js/main.js"></script>
  <script src="js/EmpregadoController.js"></script>    
     </body>
