@@ -231,11 +231,7 @@ $scope.buscarEmpregado = function() {
 
 ### Adicionando layout ao cliente com Bootstrap
 
-1) Faça o download do Bootstrap
-
-2) Copie os arquivos baixados para a pasta WebContent do projeto Rest
-
-3) Altere o código do arquivo empregado.html para
+1) Altere o código do arquivo empregado.html para
 
 ```html
 <!doctype html>
@@ -279,4 +275,4 @@ $scope.buscarEmpregado = function() {
 </html>
 ```
 
-4) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
+2) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
