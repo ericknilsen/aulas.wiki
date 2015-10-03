@@ -98,8 +98,6 @@ senha: xubuntu$1
 
 19) Digite o login e a senha cadastrados
 
-Precisamos cadastrar um usuário do tipo Application para fornecer acesso pelas aplicações. Para isso, faça:
-
 20) Execute o shell-script add-user.sh
 _$ ./add-user.sh_ 
 
