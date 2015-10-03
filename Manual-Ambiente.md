@@ -113,9 +113,9 @@ _Realm (ApplicationRealm) : ApplicationRealm_
 
 _Username : user_
 
-_Password : _
+_Password :_
 
-_Re-enter Password : _
+_Re-enter Password :_
 
 _What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app_
 
