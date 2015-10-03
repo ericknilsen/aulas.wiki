@@ -107,12 +107,18 @@ _$ ./add-user.sh_
 
 21) Digite os valores conforme solicitado:
 
-Enter the details of the new user to add.
-Realm (ApplicationRealm) : ApplicationRealm
-Username : user
-Password : 
-Re-enter Password : 
-What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app
+_Enter the details of the new user to add._
+
+_Realm (ApplicationRealm) : ApplicationRealm_
+
+_Username : user_
+
+_Password : _
+
+_Re-enter Password : _
+
+_What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app_
+
 
 ### Instalando o PostgreSQL e PgAdmin3
 
