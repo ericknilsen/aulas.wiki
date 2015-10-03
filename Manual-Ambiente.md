@@ -98,6 +98,21 @@ senha: xubuntu$1
 
 19) Digite o login e a senha cadastrados
 
+Precisamos cadastrar um usuário do tipo Application para fornecer acesso pelas aplicações. Para isso, faça:
+
+20) Execute o shell-script add-user.sh
+_$ ./add-user.sh_ 
+
+20) Escolha o tipo b) Application User
+
+21) Digite os valores conforme solicitado:
+
+Enter the details of the new user to add.
+Realm (ApplicationRealm) : ApplicationRealm
+Username : user
+Password : 
+Re-enter Password : 
+What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app
 
 ### Instalando o PostgreSQL e PgAdmin3
 
