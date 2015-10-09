@@ -109,13 +109,13 @@ _Enter the details of the new user to add._
 
 _Realm (ApplicationRealm) : ApplicationRealm_
 
-_Username : user_
+_Username: user_
 
-_Password : xubuntu$1_
+_Password: xubuntu$1_
 
 _Re-enter Password : xubuntu$1_
 
-_What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app_
+_What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none): app_
 
 
 ### Instalando o PostgreSQL e PgAdmin3
