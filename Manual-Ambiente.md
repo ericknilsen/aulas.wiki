@@ -111,9 +111,9 @@ _Realm (ApplicationRealm) : ApplicationRealm_
 
 _Username : user_
 
-_Password :xubuntu$1_
+_Password : xubuntu$1_
 
-_Re-enter Password :xubuntu$1_
+_Re-enter Password : xubuntu$1_
 
 _What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none) : app_
 
