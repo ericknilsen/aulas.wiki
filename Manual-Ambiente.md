@@ -88,9 +88,11 @@ _$ ./add-user.sh_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente07.png)
 
-_login: admin_
+_Username: admin_
 
-_senha: xubuntu$1_
+_Password: treinamento$1_
+
+_Re-enter Password : treinamento$1_
 
 17) [Enter] -> yes -> yes
 
@@ -111,9 +113,9 @@ _Realm (ApplicationRealm) : ApplicationRealm_
 
 _Username: user_
 
-_Password: xubuntu$1_
+_Password: treinamento$1_
 
-_Re-enter Password : xubuntu$1_
+_Re-enter Password : treinamento$1_
 
 _What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none): app_
 
