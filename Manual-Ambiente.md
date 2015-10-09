@@ -130,7 +130,7 @@ _$ sudo apt-get install postgresql pgadmin3_
 
 _$ sudo -u postgres psql_ 
 
-_ALTER USER postgres WITH PASSWORD 'xubuntu';_
+_ALTER USER postgres WITH PASSWORD 'treinamento';_
 
 _\q_ 
 
