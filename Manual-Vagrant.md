@@ -21,4 +21,4 @@ config.vm.network :forwarded_port, guest: 5432, host: 5433
 
 _$ vagrant provision_
 
-5) As ferramentas do ambiente de desenvolvimento estarão dentro de _<diretório do box>/ambiente_
+5) As ferramentas do ambiente de desenvolvimento estarão dentro de _\<diretório do box\>/ambiente_
