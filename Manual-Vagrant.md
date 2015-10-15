@@ -2,7 +2,7 @@
 
 2) Abra o console, navegue até o diretório do box e digite:
 
-$ vagrant add aula.box
+_$ vagrant add aula.box_
 
-$ vagrant up
+_$ vagrant up_
 
