@@ -37,4 +37,6 @@ $ sudo apt-get install pgadmin3
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant03.png)
 
+10) Indique o diretório do JBoss:
+
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
