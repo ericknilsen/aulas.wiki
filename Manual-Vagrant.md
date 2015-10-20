@@ -20,3 +20,12 @@ config.vm.network :forwarded_port, guest: 5432, host: 5433
 _$ vagrant up_
 
 5) As ferramentas do ambiente de desenvolvimento estarão dentro de _\<diretório do box\>/ambiente_
+
+6) Instale o PgAdmin3:
+
+$ sudo apt-get install pgadmin3
+
+7) Teste a conexão com o banco de dados:
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant01.png)
+
