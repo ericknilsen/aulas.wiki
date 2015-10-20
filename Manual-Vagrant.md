@@ -4,8 +4,6 @@
 
 _$ vagrant init aula.box_
 
-_$ vagrant up_
-
 3) Abra o arquivo Vagrantfile e acrescente as linhas que faltam:
 
 ```
@@ -19,6 +17,6 @@ config.vm.network :forwarded_port, guest: 5432, host: 5433
 
 4) No console, dentro do diretório do box, digite:
 
-_$ vagrant provision_
+_$ vagrant up_
 
 5) As ferramentas do ambiente de desenvolvimento estarão dentro de _\<diretório do box\>/ambiente_
