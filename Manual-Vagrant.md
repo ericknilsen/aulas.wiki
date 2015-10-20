@@ -29,3 +29,12 @@ $ sudo apt-get install pgadmin3
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant01.png)
 
+8) Abra o eclipse e escolha um workspace
+
+9) Adicione um novo servidor
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant02.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant03.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
