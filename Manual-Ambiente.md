@@ -90,9 +90,9 @@ _$ ./add-user.sh_
 
 _Username: admin_
 
-_Password: treinamento$1_
+_Password: treinamento_
 
-_Re-enter Password : treinamento$1_
+_Re-enter Password : treinamento_
 
 17) [Enter] -> yes -> yes
 
@@ -113,9 +113,9 @@ _Realm (ApplicationRealm) : ApplicationRealm_
 
 _Username: user_
 
-_Password: treinamento$1_
+_Password: treinamento_
 
-_Re-enter Password : treinamento$1_
+_Re-enter Password : treinamento_
 
 _What roles do you want this user to belong to? (Please enter a comma separated list, or leave blank for none): app_
 
