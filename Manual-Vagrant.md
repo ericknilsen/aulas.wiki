@@ -2,12 +2,12 @@
 
 2) Abra o console, navegue até o diretório do box e digite:
 
-_$ vagrant init javaee.box_
+_$ vagrant init javaee_env.box_
 
 3) Abra o arquivo Vagrantfile e acrescente as linhas que faltam:
 
 ```
-config.vm.box = "javaee.box"
+config.vm.box = "javaee_env.box"
 
 config.vm.provision :shell, path: "share.sh"  
 
