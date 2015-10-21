@@ -41,8 +41,10 @@ $ sudo apt-get install pgadmin3
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant05.png)
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant08.png)
