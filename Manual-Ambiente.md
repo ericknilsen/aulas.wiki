@@ -1,6 +1,6 @@
 ## Manual: criando o ambiente de desenvolvimento
 
-O objetivo deste manual é descrever os passos para a criação do ambiente de desenvolvimento que será utilizado nas disciplinas ministradas pelo professor [Erick Souza](http://lattes.cnpq.br/8320305785824832). O ambiente será criado em uma instância da Oracle VirtualBox rodando o Linux (Xubuntu), utilizando as seguintes ferramentas:
+O objetivo deste manual é descrever os passos para a criação do ambiente de desenvolvimento que será utilizado nas disciplinas ministradas pelo professor [Erick Souza](http://lattes.cnpq.br/8320305785824832). O ambiente será criado em uma instância da Oracle VirtualBox rodando o Linux (Ubuntu), utilizando as seguintes ferramentas:
 
 * Eclipse
 * JDK
@@ -10,7 +10,7 @@ O objetivo deste manual é descrever os passos para a criação do ambiente de d
 
 ### Fazendo o download dos arquivos
 
-1) Faça o download do [Eclipse IDE for Java EE Developers](https://eclipse.org/downloads/) e descompacte o arquivo. Neste manual foi utilizado o Eclipse Luna SR2 (4.4.2) 32 bits.
+1) Faça o download do [Eclipse IDE for Java EE Developers](https://eclipse.org/downloads/) e descompacte o arquivo. Neste manual foi utilizado o Eclipse Luna SR2 (4.4.2) 64 bits.
 
 2) Faça o download do [JBoss](http://www.jboss.org/jbossas/downloads/). Neste manual foi utilizada a versão 7.1.
 
