@@ -3,7 +3,9 @@
 
 ### Criando um banco de dados
 
-1) Para criar um banco de dados no Postgres, abra um terminal e digite pgadmin3
+1) Para criar um banco de dados no Postgres, abra um terminal e digite:
+
+_$ pgadmin3_
 
 2) Conecte-se ao SGBD e crie um banco de dados
 
@@ -27,19 +29,23 @@
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
-6) Clique em Add e informe o nome e o nome JNDI
+6) Clique em Add e informe o nome e o nome JNDI:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa05.png)
 
-7) Selecione o driver JDBC utilizado
+7) Selecione o driver JDBC utilizado:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa06.png)
 
-8) Informe os dados da conexão e realize um teste
+8) Informe os dados da conexão e realize um teste:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa07.png)
 
-9) Habilite o datasource criado
+9) Habilite o datasource criado:
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
+
+10) Teste a conexão:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
 
