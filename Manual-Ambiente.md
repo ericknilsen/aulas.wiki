@@ -42,7 +42,7 @@ _$ javac -version_
 
 1) Abra o eclipse, clique na aba Help e, em seguida, em Eclipse Marketplace.
 
-2) Pesquise pelo termo “JBoss tools”.
+2) Pesquise pelo termo “jboss”.
 
 3) Identifique a versão do JBoss tools para o eclipse utilizado e clique em install.
 
