@@ -1,4 +1,4 @@
-1) Faça o [download](https://drive.google.com/file/d/0B8K4IyiBSlnNRHBVVXdlcXpDU0k/view?usp=sharing) do arquivo que contém o box
+1) Faça o [download](https://drive.google.com/folderview?id=0B8K4IyiBSlnNZTNjbzRIdXJ2X1k&usp=sharing) do box e do script de inicialização
 
 2) Abra o console, navegue até o diretório do box e digite:
 
