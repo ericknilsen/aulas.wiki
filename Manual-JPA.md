@@ -66,7 +66,7 @@ _$ pgadmin3_
     <persistence-unit name="ExemploPU">
         <provider>org.hibernate.ejb.HibernatePersistence</provider>
         <jta-data-source>java:/TreinamentoDS</jta-data-source>
-        <class>com.sad.entity.Questao</class>        
+        <class>br.unifor.entity.Empregado</class>        
         <properties>
             <property name="hibernate.hbm2ddl.auto" value="update" />
             <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect" />
