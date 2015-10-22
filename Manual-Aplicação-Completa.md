@@ -50,7 +50,7 @@ import br.unifor.restful.model.EmpregadoVO;
 @Path("/empregado")
 public class EmpregadoResource {
     
-    @EJB(name="MeuBean")
+    @EJB
     private MeuBeanRemote meuBean;
     
     @Path("{id}")
@@ -83,54 +83,6 @@ public class EmpregadoVO {
     private String nome;
 
     //gets and sets
-}
-```
-
-1.3) Insira um provider para realizar a injeção de dependência via @EJB
-
-```java
-package br.unifor.restful.util;
-
-import com.sun.jersey.core.spi.component.ComponentContext;
-import com.sun.jersey.core.spi.component.ComponentScope;
-import com.sun.jersey.spi.inject.Injectable;
-import com.sun.jersey.spi.inject.InjectableProvider;
-
-import javax.ejb.EJB;
-import javax.naming.Context;
-import javax.naming.InitialContext;
-import javax.ws.rs.ext.Provider;
-
-import java.lang.reflect.Type;
-
-/**
- * JAX-RS EJB Injection provider.
- */
-@Provider
-public class EJBProvider implements InjectableProvider<EJB, Type> {
-
-    public ComponentScope getScope() {
-             return ComponentScope.Singleton;
-    }
-
-    public Injectable<Object> getInjectable(ComponentContext cc, EJB ejb, Type t) {
-             if (!(t instanceof Class)) return null;
-
-             try {            
-                 Context ic = new InitialContext();
-                      
-                 final Object o = ic.lookup("java:global/ProjetoEAR/ModuloEJB/"+ejb.name());
-
-                 return new Injectable<Object>() {
-                       public Object getValue() {
-                           return o;
-                       }
-                 };
-             } catch (Exception e) {
-                e.printStackTrace();
-                return null;
-            }
-     }
 }
 ```
 
