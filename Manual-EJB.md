@@ -1,4 +1,4 @@
-## Manual: criando um EJB
+## Manual: criando uma aplicação com EJB
 
 1) Crie um Enterprise Application Project
 
@@ -87,6 +87,8 @@ public class JndiUtils {
         env.put(Context.INITIAL_CONTEXT_FACTORY,"org.jboss.naming.remote.client.InitialContextFactory");
         env.put(Context.URL_PKG_PREFIXES, "org.jboss.naming:org.jnp.interfaces");
         env.put(Context.PROVIDER_URL, "remote://localhost:4447");
+        env.put(Context.SECURITY_PRINCIPAL, "user");  
+        env.put(Context.SECURITY_CREDENTIALS, "treinamento");
         env.put("jboss.naming.client.ejb.context", true);
         Context context = new InitialContext(env);
         
