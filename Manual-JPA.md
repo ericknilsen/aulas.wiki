@@ -25,7 +25,7 @@ _$ pgadmin3_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa03.png)
 
-5) Clique em Datasources para adicionar um novo
+5) Na aba Profiles, clique em Datasources para adicionar um novo
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
