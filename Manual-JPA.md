@@ -47,7 +47,7 @@ _$ pgadmin3_
 
 10) Teste a conexão:
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa09.png)
 
 
 ### Testando uma aplicação
