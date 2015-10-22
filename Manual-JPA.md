@@ -65,7 +65,7 @@ _$ pgadmin3_
     version="2.0">
     <persistence-unit name="ExemploPU">
         <provider>org.hibernate.ejb.HibernatePersistence</provider>
-        <jta-data-source>java:/ExemploDS</jta-data-source>
+        <jta-data-source>java:/TreinamentoDS</jta-data-source>
         <class>com.sad.entity.Questao</class>        
         <properties>
             <property name="hibernate.hbm2ddl.auto" value="update" />
