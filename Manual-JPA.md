@@ -7,7 +7,7 @@
 
 _$ pgadmin3_
 
-2) Conecte-se ao SGBD e crie um banco de dados
+2) Conecte-se ao SGBD e crie um banco de dados:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa01.png)
 
@@ -15,17 +15,17 @@ _$ pgadmin3_
 
 ### Configurando um datasource
 
-1) Baixe a versão mais atual do [driver JDBC para Postgres](https://jdbc.postgresql.org/download.html)
+1) Baixe a versão mais atual do [driver JDBC para Postgres](https://jdbc.postgresql.org/download.html).
 
 2) Copie o jar do driver JDBC (neste caso, postgresql-9.1-903.jdbc4.jar) para a pasta $JBOSS_HOME/standalone/deployments.
 
 3) Entre no console de administração do JBoss para criação de um Data Source, acessando o endereço [http://localhost:8080/](http://localhost:8080/)
 
-4) Insira as credenciais de acesso e clique em Administration Console
+4) Insira as credenciais de acesso e clique em Administration Console:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa03.png)
 
-5) Na aba Profiles, clique em Datasources para adicionar um novo
+5) Na aba Profiles, clique em Datasources para adicionar um novo:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
@@ -37,7 +37,7 @@ _$ pgadmin3_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa06.png)
 
-8) Informe os dados da conexão e realize um teste:
+8) Informe os dados da conexão:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa07.png)
 
