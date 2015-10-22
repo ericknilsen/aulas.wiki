@@ -181,6 +181,7 @@ $scope.buscarEmpregado = function() {
 
 5) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
 
+[http://localhost:8080/ExemploRest/empregado.html](http://localhost:8080/ExemploRest/empregado.html)
 
 ### Adicionando layout ao cliente com Bootstrap
 
@@ -229,3 +230,5 @@ $scope.buscarEmpregado = function() {
 ```
 
 2) Abra o arquivo empregado.html em um navegador e teste o seu funcionamento
+
+[http://localhost:8080/ExemploRest/empregado.html](http://localhost:8080/ExemploRest/empregado.html)
