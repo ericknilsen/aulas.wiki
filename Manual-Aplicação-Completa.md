@@ -47,6 +47,7 @@ import br.unifor.bean.service.MeuBeanRemote;
 import br.unifor.entity.Empregado;
 import br.unifor.restful.model.EmpregadoVO;
 
+@Stateless
 @Path("/empregado")
 public class EmpregadoResource {
     
