@@ -77,9 +77,11 @@ _$ javac -version_
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente06.png)
 
 13) Abra o terminal e navegue para a pasta bin do JBoss. 
+
 _$ cd tools/jboss-eap-6.4/bin_
 
 14) Execute o shell-script add-user.sh
+
 _$ ./add-user.sh_ 
 
 15) Escolha o tipo a) Management User
@@ -101,6 +103,7 @@ _Re-enter Password : treinamento_
 19) Digite o login e a senha cadastrados
 
 20) Execute o shell-script add-user.sh
+
 _$ ./add-user.sh_ 
 
 20) Escolha o tipo b) Application User
