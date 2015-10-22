@@ -8,10 +8,7 @@
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/rest/rest03.png)
 
-
-2) Adicione os jars do Jersey e do Jackson ao diretório WebContent/WEB-INF/lib
-
-3) Crie a classe _br.unifor.restful.resources.HelloWorldResource_ 
+2) Crie a classe _br.unifor.restful.resources.HelloWorldResource_ 
 
 ```java
 package br.unifor.restful.resources;
@@ -31,7 +28,7 @@ public class HelloWorldResource {
 }
 ```
 
-4) Introduza o seguinte mapeamento no arquivo web.xml
+3) Introduza o seguinte mapeamento no arquivo web.xml
 
 ```xml
 <context-param>
@@ -63,6 +60,6 @@ public class HelloWorldResource {
 </servlet-mapping>
 ```
 
-5) Inicie o servidor de aplicação e acesse o link abaixo para ver a saída
+4) Inicie o servidor de aplicação e acesse o link abaixo para ver a saída
 
 [http://localhost:8080/ExemploRest/rest/helloworld](http://localhost:8080/ExemploRest/rest/helloworld) 
