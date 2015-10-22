@@ -48,7 +48,7 @@ _$ javac -version_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente01.png)
 
-4) Desmarque todas as opções e deixe apenas a opção JBossAS Tools marcada.
+4) Deixe todas as opções marcadas.
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente02.png)
 
