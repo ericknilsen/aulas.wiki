@@ -56,3 +56,7 @@ $ sudo apt-get install pgadmin3
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant08.png)
+
+11) Teste o servidor:
+
+[http://localhost:8080](http://localhost:8080)
