@@ -2,15 +2,15 @@
 
 1) Crie uma estrutura de diretórios (e.g. ExemploAngularJS/js) 
 
-2) Abra o Sublime Text e importe o diretório criado
+2) Abra o _Sublime Text_ e importe o diretório criado
 
-3) Crie o arquivo main.js na pasta js e insira o código abaixo para instanciar um módulo
+3) Crie o arquivo _main.js_ na pasta js e insira o código abaixo para instanciar um módulo
 
 ```javascript
 var app = angular.module('Hello', []);
 ```
 
-4) Crie o arquivo HelloController.js na pasta js e insira o código abaixo para a criação de um controlador e atualização do modelo a partir de uma função
+4) Crie o arquivo _HelloController.js_ na pasta js e insira o código abaixo para a criação de um controlador e atualização do modelo a partir de uma função
 
 ```javascript
 app.controller('HelloController', function($scope) {
@@ -22,7 +22,7 @@ app.controller('HelloController', function($scope) {
 });
 ```
 
-5) Crie o arquivo index.html na pasta ExemploAngularJS com o seguinte conteúdo
+5) Crie o arquivo _index.html_ na pasta _ExemploAngularJS_ com o seguinte conteúdo
 
 ```html
 <!doctype html>
