@@ -138,8 +138,7 @@ var app = angular.module('EmpregadoApp', []);
 app.controller('EmpregadoController', function($scope, $http) {    
 $scope.empregado = {};    
 $scope.buscarEmpregado = function() {                
-    $http.get('http://localhost:8080/ExemploRest/rest/empregado/'+
-       $scope.id).success(            
+    $http.get('http://localhost:8080/ExemploRest/rest/empregado/'+$scope.id).success(
             function(dados) {                                       
                  $scope.empregado = dados;                
             }
