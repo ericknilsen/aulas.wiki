@@ -32,7 +32,7 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app05.png)
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app05.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app06.png)
 
 ### Integrando Rest+EJB+JPA
 
