@@ -196,42 +196,47 @@ $scope.buscarEmpregado = function() {
 ```html
 <!doctype html>
 <html lang="pt" ng-app="EmpregadoApp">
- <head>
-    <meta charset="UTF-8">
-    <title>Empregado</title>    
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">    
+<head>
+<meta charset="UTF-8">
+<title>Empregado</title>
+<link rel="stylesheet"
+	href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
 
- </head>
- <body ng-controller="EmpregadoController">
- <div class="jumbotron">
-     <div class="container">
-     <h3>Tela de empregado</h3>      
-   </div>
- </div>
+</head>
+<body ng-controller="EmpregadoController">
+	<div class="jumbotron">
+		<div class="container">
+			<h3>Tela de empregado</h3>
+		</div>
+	</div>
 
- <form name="formEmpregado">        
-   <div class="col-md-1">  
-   <fieldset>            
-   <div class="form-group">
-   <label>ID</label>
-   <input type="text" ng-model="id" class="form-control">           
-   </div>          
-   <button class="btn btn-primary" ng-click="buscarEmpregado()">
-       Buscar</button>  
-   </fieldset>        
-       </div>          
-       <div class="col-md-1">
-          <div class="form-group">
-          <label>Nome</label>        
-       {{empregado.nome}}
-       </div>
-   </div>
- </form>
-    
- <script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
- <script src="js/main.js"></script>
- <script src="js/EmpregadoController.js"></script>    
-    </body>
+	<form name="formEmpregado">
+		<div class="col-md-1">
+			<fieldset>
+				<div class="form-group">
+					<label>ID</label>
+				</div>
+				<div class="form-group">
+					<input type="text" ng-model="id" class="form-control">
+				</div>
+				<button class="btn btn-primary" ng-click="buscarEmpregado()">Buscar</button>
+			</fieldset>
+		</div>
+		<div class="col-md-1">
+			<fieldset>
+				<div class="form-group">
+					<label>Nome</label>
+				</div>
+				<div class="form-group">{{empregado.nome}}</div>
+			</fieldset>
+		</div>
+	</form>
+
+	<script
+		src="http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+	<script src="js/main.js"></script>
+	<script src="js/EmpregadoController.js"></script>
+</body>
 </html>
 ```
 
