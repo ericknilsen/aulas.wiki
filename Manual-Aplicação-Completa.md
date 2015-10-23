@@ -16,6 +16,12 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 4.1) Associe o projeto Rest ao EAR criado no passo 2
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app02.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app03.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app04.png)
+
 4.2) Transfira a interface remota br.unifor.bean.MeuBeanRemote do cliente EJB para o módulo EJB
 
 4.3) Transfira a entidade br.unifor.entity.Empregado do cliente EJB para o módulo EJB
@@ -24,8 +30,9 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 4.5) Adicione o módulo EJB ao Build Path do projeto Rest
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app02.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app05.png)
 
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app05.png)
 
 ### Integrando Rest+EJB+JPA
 
