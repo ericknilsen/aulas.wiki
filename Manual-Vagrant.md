@@ -9,7 +9,7 @@ _$ vagrant init ubuntu/trusty64_
 config.vm.network :forwarded_port, guest: 5432, host: 5433
 ```
 
-3) Crie o arquivo configure.sh com o seguinte conteúdo:
+3) Crie o arquivo _configure.sh_ com o seguinte conteúdo:
 
 ```shell
 #!/usr/bin/env bash
