@@ -68,12 +68,11 @@ sudo apt-get install -y default-jre
 /vagrant/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 ```
 
-4) No console, dentro do diretório do box, digite:
+4) Carregue a máquina:
 
 _$ vagrant up_
 
-
-5) Após o carregamento da box, acesse-a via ssh:
+5) Após o carregamento da máquina, acesse-a via ssh:
 
 _$ vagrant ssh_
 
