@@ -1,5 +1,5 @@
 
-1) Abra o console, navegue em um diretório da sua escolha e digite:
+1) Abra o console, navegue até um diretório da sua escolha e digite:
 
 _$ vagrant init ubuntu/trusty64_
 
