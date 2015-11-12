@@ -106,11 +106,9 @@ $ sudo apt-get install pgadmin3
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant05.png)
 
-11.2) Selecione o tipo _Standard VM_
-
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
 
-11.3) Indique o diretório do JDK contido em _\<diretório do box\>/ambiente_
+11.2) Indique o diretório do JDK contido no diretório compartilhado do vagrant
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
 
