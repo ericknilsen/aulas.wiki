@@ -11,7 +11,7 @@ config.vm.network :forwarded_port, guest: 5432, host: 5433
 
 3) Crie o arquivo configure.sh com o seguinte conteúdo:
 
-```shellscript
+```shell
 #!/usr/bin/env bash
 
 cd /vagrant
