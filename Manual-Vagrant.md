@@ -1,16 +1,15 @@
-1) Faça o [download](https://drive.google.com/folderview?id=0B8K4IyiBSlnNZTNjbzRIdXJ2X1k&usp=sharing) do box e do script de inicialização
 
-2) Abra o console, navegue em um diretório da sua escolha e digite:
+1) Abra o console, navegue em um diretório da sua escolha e digite:
 
 _$ vagrant init ubuntu/trusty64_
 
-3) Abra o arquivo Vagrantfile gerado e acrescente a linha:
+2) Abra o arquivo Vagrantfile gerado e acrescente a linha:
 
 ```
 config.vm.network :forwarded_port, guest: 5432, host: 5433
 ```
 
-4) Crie o arquivo configure.sh com o seguinte conteúdo:
+3) Crie o arquivo configure.sh com o seguinte conteúdo:
 
 ```
 #!/usr/bin/env bash
@@ -67,54 +66,55 @@ sudo apt-get install -y default-jre
 
 /vagrant/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
 /vagrant/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
-
-5) No console, dentro do diretório do box, digite:
-
-_$ vagrant up_
 ```
 
-6) Após o carregamento da box, acesse-a via ssh:
+4) No console, dentro do diretório do box, digite:
+
+_$ vagrant up_
+
+
+5) Após o carregamento da box, acesse-a via ssh:
 
 _$ vagrant ssh_
 
-7) Execute o script para configuração da máquina:
+6) Execute o script para configuração da máquina:
 
 _$ sh /vagrant/configure.sh_
 
-8) Instale o PgAdmin3 no SO do hospedeiro:
+7) Instale o PgAdmin3 no SO do hospedeiro:
 
 $ sudo apt-get install pgadmin3
 
-9) Teste a conexão com o banco de dados:
+8) Teste a conexão com o banco de dados:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant01.png)
 
-10) Abra o eclipse e escolha um workspace
+9) Abra o eclipse e escolha um workspace
 
-11) Adicione um novo servidor
+10) Adicione um novo servidor
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant02.png)
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant03.png)
 
-12) Indique os diretórios do JBoss e do JDK:
+11) Indique os diretórios do JBoss e do JDK:
 
-12.1) Adicione um novo JDK
+11.1) Adicione um novo JDK
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
 
-12.2) Selecione o tipo _Standard VM_
+11.2) Selecione o tipo _Standard VM_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant05.png)
 
-12.2) Selecione o tipo _Standard VM_
+11.2) Selecione o tipo _Standard VM_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
 
-12.3) Indique o diretório do JDK contido em _\<diretório do box\>/ambiente_
+11.3) Indique o diretório do JDK contido em _\<diretório do box\>/ambiente_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant08.png)
 
-13) Teste o servidor: [http://localhost:8080](http://localhost:8080)
+12) Teste o servidor: [http://localhost:8080](http://localhost:8080)
