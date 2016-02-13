@@ -45,7 +45,38 @@ $ cd Tools
 2) Dentro do diretorio, crie o script configure.sh com o seguinte conteúdo 
 
 ```shell
+#!/usr/bin/env bash
 
+wget -O eclipse.tar.gz http://eclipse.c3sl.ufpr.br/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-linux-gtk-x86_64.tar.gz; 
+tar -xvzf eclipse.tar.gz; 
+rm eclipse.tar.gz;
+
+wget -O jboss-as-7.1.1.Final.tar.gz http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
+
+tar -xvzf jboss-as-7.1.1.Final.tar.gz
+
+rm jboss-as-7.1.1.Final.tar.gz
+
+sudo add-apt-repository ppa:webupd8team/java
+
+sudo apt-get update
+
+sudo apt-get install oracle-java7-installer
+
+sudo apt-get install -q -y postgresql pgadmin3
+
+sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
+
+POSTGRESQL_CONF="/etc/postgresql/9.4/main/postgresql.conf"
+
+sudo sed -i "59s/.*/listen_addresses = '*'/" $POSTGRESQL_CONF
+
+PG_HBA_CONF="/etc/postgresql/9.4/main/pg_hba.conf"
+
+sudo echo "host all all all password" >> $PG_HBA_CONF
+
+/home/javaee/Tools/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
+/home/javaee/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 ```
 
 3) Execute o script
