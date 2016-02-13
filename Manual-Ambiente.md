@@ -111,10 +111,6 @@ $ sudo sh configure.sh
 
 8) Indique os diretórios do JBoss e do JDK:
 
-8.1) Indique o diretório do JDK instalado
-
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
-
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant08.png)
 
 9) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
