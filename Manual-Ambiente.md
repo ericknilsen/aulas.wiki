@@ -111,17 +111,7 @@ $ sudo sh configure.sh
 
 8) Indique os diretórios do JBoss e do JDK:
 
-8.1) Adicione um novo JDK
-
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
-
-8.2) Selecione o tipo _Standard VM_
-
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant05.png)
-
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
-
-8.3) Indique o diretório do JDK baixado
+8.1) Indique o diretório do JDK instalado
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
 
