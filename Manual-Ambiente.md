@@ -90,7 +90,7 @@ $ sudo sh configure.sh
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
 
-8.3) Indique o diretório do JDK contido no diretório compartilhado do vagrant
+8.3) Indique o diretório do JDK baixado
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
 
