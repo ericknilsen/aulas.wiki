@@ -42,7 +42,7 @@ $ sudo ./VBoxLinuxAdditions.run
 $ mkdir Tools
 $ cd Tools
 ```
-2) Dentro do diretorio, crie o script configure.sh com o seguinte conteúdo 
+2) Dentro do diretório, crie o script _configure.sh_ com o seguinte conteúdo 
 
 ```shell
 #!/usr/bin/env bash
