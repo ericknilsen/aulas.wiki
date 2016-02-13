@@ -72,19 +72,31 @@ $ sudo sh configure.sh
 
 6) Reinicie o eclipse conforme solicitado.
 
-7) Na aba Servers, clique com o botão direito e, em seguida, em New -> Server.
+7) Adicione um novo servidor
 
-8) Marque a opção JBoss AS 7.1
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant02.png)
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente03.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant03.png)
 
-9) Next -> Next
+8) Indique os diretórios do JBoss e do JDK:
 
-10) Selecione a pasta descompactada do JBoss e a versão do JRE instalado.
+8.1) Adicione um novo JDK
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente04.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant04.png)
 
-11) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
+8.2) Selecione o tipo _Standard VM_
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant05.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant06.png)
+
+8.3) Indique o diretório do JDK contido no diretório compartilhado do vagrant
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant07.png)
+
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/vagrant/vagrant08.png)
+
+9) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente05.png)
 
