@@ -28,13 +28,31 @@ $ sudo apt-get install make
  
 6) No terminal, navegue até o diretório montado e digite
 
-_$ sudo ./VBoxLinuxAdditions.run_
+```shell
+$ sudo ./VBoxLinuxAdditions.run
+```
 
 7) Reinicie a VM
 
 ### Configurando o ambiente de desenvolvimento
 
+1) Crie um diretório e navegue para dentro dele 
 
+```shell
+$ mkdir Tools
+$ cd Tools
+```
+2) Dentro do diretorio, crie o script configure.sh com o seguinte conteúdo 
+
+```shell
+
+```
+
+3) Execute o script
+
+```shell
+$ sudo sh configure.sh 
+```
 
 ### Instalando o JBoss
 
