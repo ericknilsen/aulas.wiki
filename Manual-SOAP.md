@@ -96,12 +96,7 @@ public class Main {
 A saída deve ser algo parecido com:
 
 ```xml
-ID: 1
-Response-Code: 200
-Encoding: UTF-8
-Content-Type: text/xml;charset=UTF-8
-Headers: {Content-Length=[215], content-type=[text/xml;charset=UTF-8], Date=[Mon, 21 Sep 2015 17:19:11 GMT], Server=[Apache-Coyote/1.1]}
-Payload: <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"><soap:Body><ns2:helloResponse xmlns:ns2="http://ws.t017.unifor.br/"><return>Hello Mundo!</return></ns2:helloResponse></soap:Body></soap:Envelope>
---------------------------------------
+Abr 01, 2016 10:17:51 AM org.apache.cxf.service.factory.ReflectionServiceFactoryBean buildServiceFromClass
+INFORMAÇÕES: Creating Service {http://ws.t017.unifor.br/}HelloServiceService from class br.unifor.t017.ws.HelloService
 Hello Mundo!
 ```
