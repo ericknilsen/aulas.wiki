@@ -76,8 +76,6 @@ O WSDL do serviço criado pode ser acessado em: [http://localhost:8080/WSProj/se
 4) Adicione uma classe para acessar os métodos do serviço
 
 ```java
-import org.apache.cxf.interceptor.LoggingInInterceptor;
-import org.apache.cxf.interceptor.LoggingOutInterceptor;
 import org.apache.cxf.jaxws.JaxWsProxyFactoryBean;
 
 import br.unifor.t017.ws.HelloService;
@@ -88,8 +86,6 @@ public class Main {
 
           factory.setServiceClass(HelloService.class);
           factory.setAddress("http://localhost:8080/WSProj/services/HelloServicePort?wsdl");
-          factory.getInInterceptors().add(new LoggingInInterceptor());
-          factory.getOutInterceptors().add(new LoggingOutInterceptor());
           HelloService client = (HelloService) factory.create();
           System.out.println(client.hello("Mundo")); 
     }
