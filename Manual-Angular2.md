@@ -108,7 +108,7 @@ export class AppComponent{}
 
 7) Crie o arquivo de inicialização _boot.ts_ e acrescende o seguinte conteúdo:
 
-```shellscript
+```script
 touch boot.ts
 ```
 
@@ -117,4 +117,46 @@ import {bootstrap}    from 'angular2/platform/browser'
 import {AppComponent} from './app-component'
  
 bootstrap(AppComponent);
+```
+
+8) Crie o arquivo _index.html_ na raiz da aplicação e acrescende o seguinte conteúdo:
+
+```script
+cd ..
+touch index.html
+```
+
+```html
+<html>
+ 
+  <head>
+    <title>Angular 2 QuickStart</title>
+ 
+    <!-- 1. Carregam as bibliotecas da aplicação -->
+    <script src="node_modules/angular2/bundles/angular2-polyfills.js"></script>
+    <script src="node_modules/systemjs/dist/system.src.js"></script>
+    <script src="node_modules/rxjs/bundles/Rx.js"></script>
+    <script src="node_modules/angular2/bundles/angular2.dev.js"></script>
+ 
+    <!-- 2. Configura o SystemJS, que é responsável por carregar os arquivos js assincronamente -->
+    <script>
+      System.config({
+        packages: {        
+          app: {
+            format: 'register',
+            defaultExtension: 'js'
+          }
+        }
+      });
+      System.import('app/boot').then(null, console.error.bind(console));
+    </script>
+ 
+  </head>
+ 
+  <!-- 3. Exibe a aplicação -->
+  <body>
+    <meu-app>Carregando...</meu-app>
+  </body>
+  
+</html>
 ```
