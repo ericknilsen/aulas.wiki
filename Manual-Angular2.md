@@ -23,6 +23,7 @@ O comando acima criará um arquivo chamado _package.json_ no diretório raiz da 
   "version": "1.0.0",
   "scripts": {
     "tsc": "tsc",
+    "clean": "rm -r app/js/*",
     "tsc:w": "tsc -w",
     "lite": "lite-server",
     "start": "concurrent \"npm run tsc:w\" \"npm run lite\" "
