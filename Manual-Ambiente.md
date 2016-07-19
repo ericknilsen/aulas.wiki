@@ -82,7 +82,7 @@ sudo /etc/init.d/postgresql restart
 # Instalação do editor VSCode
 wget -O VSCode.zip https://go.microsoft.com/fwlink/?LinkID=620884; 
 unzip VSCode.zip; 
-rm VSCode.zip
+rm VSCode.zip;
 sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 ```
 
