@@ -123,7 +123,7 @@ bootstrap(AppComponent);
 
 ```script
 cd ..
-$ touch index.html
+touch index.html
 ```
 
 ```html
@@ -159,4 +159,9 @@ $ touch index.html
   </body>
   
 </html>
+```
+
+9) Execute a aplicação:
+```script
+npm start
 ```
