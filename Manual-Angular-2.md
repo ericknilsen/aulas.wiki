@@ -106,7 +106,7 @@ import {Component} from 'angular2/core';
 export class AppComponent{}
 ```
 
-7) Crie o arquivo de inicialização _boot.ts_ e acrescende o seguinte conteúdo:
+7) Crie o arquivo de inicialização _app/boot.ts_ e acrescende o seguinte conteúdo:
 
 ```script
 touch boot.ts
