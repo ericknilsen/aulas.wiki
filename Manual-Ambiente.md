@@ -85,9 +85,10 @@ unzip VSCode.zip;
 rm VSCode.zip;
 sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 
-# Instalação do NodeJS
+# Instalação do NodeJS e atualização do NPM
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
+npm install npm -g
 ```
 
 3) Execute o script
