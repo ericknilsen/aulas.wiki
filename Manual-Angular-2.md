@@ -1,4 +1,4 @@
-## Manual: criando uma aplicação com Angular2
+## Manual: criando uma aplicação com Angular 2
 
 1) No terminal, execute os comandos para criar e navegar para dentro de um diretório:
 
