@@ -123,7 +123,7 @@ bootstrap(AppComponent);
 
 ```script
 cd ..
-touch index.html
+$ touch index.html
 ```
 
 ```html
