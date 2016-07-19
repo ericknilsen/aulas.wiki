@@ -108,7 +108,7 @@ export class AppComponent{}
 
 7) Crie o arquivo de inicialização _boot.ts_ e acrescende o seguinte conteúdo:
 
-```script
+```shellscript
 touch boot.ts
 ```
 
