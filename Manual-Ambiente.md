@@ -75,8 +75,15 @@ sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
 sudo /etc/init.d/postgresql restart
 
+# Criação dos usuários do JBoss
 /home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
 /home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
+
+# Instalação do editor VSCode
+wget -O VSCode.zip https://go.microsoft.com/fwlink/?LinkID=620884; 
+unzip VSCode.zip; 
+rm VSCode.zip
+sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 ```
 
 3) Execute o script
