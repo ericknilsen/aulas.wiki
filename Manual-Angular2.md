@@ -15,11 +15,11 @@ npm init -y
 
 O comando acima criará um arquivo chamado _package.json_ no diretório raiz da aplicação, que conterá as informações do projeto.
 
-Edite o arquivo _package.json_ e adicione o seguinte conteúdo nele:
+3) Edite o arquivo _package.json_ e adicione o seguinte conteúdo nele:
 
 ```javascript
 {
-   "name": "exemplo-angular2",
+  "name": "exemplo-angular2",
   "version": "1.0.0",
   "scripts": {
     "tsc": "tsc",
@@ -44,43 +44,37 @@ Edite o arquivo _package.json_ e adicione o seguinte conteúdo nele:
   }
 }
 ``` 
-2) Abra o _Sublime Text_ e importe o diretório criado
 
-3) Crie o arquivo _main.js_ na pasta _ExemploAngularJS/js_ e insira o código abaixo para instanciar um módulo:
+Em ‘scripts’ temos os comandos que executaremos para compilar e inicializar nosso servidor local, e em ‘dependencies’ e ‘devDependencies’ temos informações das bibliotecas a serem incluídas e utilizadas no projeto.
 
-```javascript
-var app = angular.module('Hello', []);
+4) Baixe as bibliotecas:
+
+```script
+npm install
 ```
 
-4) Crie o arquivo _HelloController.js_ na pasta _ExemploAngularJS/js_ e insira o código abaixo para a criação de um controlador e atualização do modelo a partir de uma função:
+5) Crie o arquivo de configuração do TypeScript:
 
-```javascript
-app.controller('HelloController', function($scope) {
-    $scope.total = 0;
-
-    $scope.incrementar = function() {
-        $scope.total++;
-    }
-});
+```script
+touch tsconfig.json
 ```
 
-5) Crie o arquivo _index.html_ na pasta _ExemploAngularJS_ com o seguinte conteúdo:
+6) Acrescende o seguinte conteúdo ao arquivo _tsconfig.json_:
 
-```html
-<!doctype html>
-<html lang="pt" ng-app="Hello">
-<head>
-    <meta charset="UTF-8">
-    <title>Hello World</title>        
-</head>
-<body ng-controller="HelloController">
-    <button ng-click="incrementar()">Clicar</button>
-    <label>Você clicou: {{total}} vezes</label>
-    
-    <script src= "http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js">
-    </script> 
-    <script src="js/main.js"></script>
-    <script src="js/HelloController.js"></script>    
-</body>
-</html>
+```javascript
+{
+  "compilerOptions": {
+    "target": "ES5",
+    "module": "system",
+    "moduleResolution": "node",
+    "sourceMap": true,
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "removeComments": false,
+    "noImplicitAny": false
+  },
+  "exclude": [
+    "node_modules"
+  ]
+}
 ```
