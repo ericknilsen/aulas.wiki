@@ -1,6 +1,17 @@
 ## Manual: criando uma aplicação com Angular2
 
-1) Crie uma estrutura de diretórios (e.g. _ExemploAngularJS/js_) 
+1) No terminal, execute os comandos:
+
+```script
+mkdir exemplo-angular2
+cd exemplo-angular2
+``` 
+
+2) Inicialize o npm:
+
+```script
+npm init -y
+``` 
 
 2) Abra o _Sublime Text_ e importe o diretório criado
 
