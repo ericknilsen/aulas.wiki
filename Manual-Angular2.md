@@ -71,7 +71,8 @@ touch tsconfig.json
     "emitDecoratorMetadata": true,
     "experimentalDecorators": true,
     "removeComments": false,
-    "noImplicitAny": false
+    "noImplicitAny": false,
+    "outDir": "app/js"
   },
   "exclude": [
     "node_modules"
