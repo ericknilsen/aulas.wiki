@@ -57,13 +57,11 @@ Em ‘scripts’ temos os comandos que executaremos para compilar e inicializar 
 npm install
 ```
 
-5) Crie o arquivo de configuração do TypeScript:
+5) Crie o arquivo de configuração do TypeScript e acrescende o seguinte conteúdo:
 
 ```script
 touch tsconfig.json
 ```
-
-6) Acrescende o seguinte conteúdo ao arquivo _tsconfig.json_:
 
 ```javascript
 {
@@ -82,4 +80,28 @@ touch tsconfig.json
     "node_modules"
   ]
 }
+```
+6) Monte um componente conforme os passos a seguir:
+
+6.1) Crie o diretório 'app' dentro de 'exemplo-angular2'
+
+```script
+mkdir app
+cd app
+```
+
+6.2) Crie o arquivo _app/app-component.ts_ e acrescende o seguinte conteúdo:
+ 
+```typescript
+touch app-component.ts
+```
+
+```script
+import {Component} from 'angular2/core';
+ 
+@Component({
+    selector: 'meu-app',
+    template: '<h1>Meu primeiro app com o Angular 2!!!</h1>'
+})
+export class AppComponent{}
 ```
