@@ -84,6 +84,10 @@ wget -O VSCode.zip https://go.microsoft.com/fwlink/?LinkID=620884;
 unzip VSCode.zip; 
 rm VSCode.zip;
 sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
+
+# Instalação do NodeJS
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+sudo apt-get install -y nodejs
 ```
 
 3) Execute o script
