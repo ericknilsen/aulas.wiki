@@ -92,11 +92,11 @@ cd app
 
 6.2) Crie o arquivo _app/app-component.ts_ e acrescende o seguinte conteúdo:
  
-```typescript
+```script
 touch app-component.ts
 ```
 
-```script
+```typescript
 import {Component} from 'angular2/core';
  
 @Component({
