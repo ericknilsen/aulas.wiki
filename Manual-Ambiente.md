@@ -45,38 +45,38 @@ $ cd Tools
 2) Dentro do diretório, crie o script _configure.sh_ com o seguinte conteúdo 
 
 ```shell
-#!/usr/bin/env bash
-
+# Download do Eclipse
 wget -O eclipse.tar.gz http://eclipse.c3sl.ufpr.br/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-linux-gtk-x86_64.tar.gz; 
 tar -xvzf eclipse.tar.gz; 
 rm eclipse.tar.gz;
 
-wget -O jboss-as-7.1.1.Final.tar.gz http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
-
-tar -xvzf jboss-as-7.1.1.Final.tar.gz
-
-rm jboss-as-7.1.1.Final.tar.gz
-
+# Instalação e configuração do JDK
+sudo apt-get install -y python-software-properties
 sudo add-apt-repository ppa:webupd8team/java
-
 sudo apt-get update
+sudo apt-get install -y oracle-java7-installer
 
-sudo apt-get install oracle-java7-installer
+# Instalação e configuração do JBoss
+wget -O jboss-as-7.1.1.Final.tar.gz http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
+tar -xvzf jboss-as-7.1.1.Final.tar.gz
+rm jboss-as-7.1.1.Final.tar.gz
+wget -O postgresql.jar https://jdbc.postgresql.org/download/postgresql-9.4-1205.jdbc4.jar
+mv postgresql.jar jboss-as-7.1.1.Final/standalone/deployments
 
+# Instalação e configuração do PostgreSQL
 sudo apt-get install -q -y postgresql pgadmin3
-
 sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
-
 POSTGRESQL_CONF="/etc/postgresql/9.4/main/postgresql.conf"
-
+sudo chmod 777 $POSTGRESQL_CONF
 sudo sed -i "59s/.*/listen_addresses = '*'/" $POSTGRESQL_CONF
-
 PG_HBA_CONF="/etc/postgresql/9.4/main/pg_hba.conf"
-
+sudo chmod 777 $PG_HBA_CONF
+sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
+sudo /etc/init.d/postgresql restart
 
-/home/javaee/Tools/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
-/home/javaee/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
+/home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
+/home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 ```
 
 3) Execute o script
