@@ -161,7 +161,42 @@ touch index.html
 </html>
 ```
 
-9) Execute a aplicação:
+9) Compile e execute a aplicação:
 ```script
+npm run tsc
 npm start
+```
+
+10) Modifique o arquitvo _app-component.ts_:
+
+```typescript
+import {Component} from 'angular2/core';
+
+@Component({
+    selector: 'meu-app',
+    templateUrl: 'app/view/pagina.html'
+})
+export class AppComponent{
+
+    total:number = 0;
+
+    incrementar():number {
+        return this.total++;
+    }
+}
+```
+
+11) Crie o arquivo _app/view/pagina.html com o seguinte conteúdo:
+
+```typescript
+<!doctype html>
+<html lang="pt">
+    <head>
+           <title>Página</title> 
+    </head>
+    <body>
+        <button (click)="incrementar()">Clicar</button>
+        <label>Você clicou: {{total}} vezes</label>        
+    </body>
+</html>
 ```
