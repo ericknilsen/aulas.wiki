@@ -31,7 +31,7 @@ O comando acima criará um arquivo chamado _package.json_ no diretório raiz da 
   "author": "Erick Souza",
   "license": "ISC",
   "dependencies": {
-    "angular2": "2.0.0-beta.1",
+    "angular2": "2.0.0-beta.0",
     "bootstrap": "3.3.6",
     "es6-promise": "3.0.2",
     "es6-shim": "0.34.1",
@@ -43,7 +43,7 @@ O comando acima criará um arquivo chamado _package.json_ no diretório raiz da 
   },
   "devDependencies": {
     "concurrently": "1.0.0",
-    "lite-server": "1.3.2",
+    "lite-server": "1.3.1",
     "typescript": "1.7.5"
   }
 }
