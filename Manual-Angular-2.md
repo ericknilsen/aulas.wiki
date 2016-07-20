@@ -186,7 +186,7 @@ export class AppComponent{
 }
 ```
 
-11) Crie o arquivo _app/view/pagina.html com o seguinte conteúdo:
+11) Crie o arquivo _app/view/pagina.html_ com o seguinte conteúdo:
 
 ```typescript
 <!doctype html>
