@@ -177,7 +177,7 @@ touch index.html
 Esta página será a primeira carregada na aplicação e possui três partes importantes:
 - Carregamento das bibliotecas necessárias à aplicação, como as do Algular2 e Bootstrap (que ainda não adicionamos).
 - Configuração do SistemJS, responsável pelo carregamento assíncrono dos arquivos. Repare que o arquivo boot.ts criado no passo anterior é carregado.
-- Exibição da aplicação, que utiliza a tag _<meu-app>_ definida no atributo selector do AppComponent.
+- Exibição da aplicação, que utiliza a tag _\<meu-app\>_ definida no atributo selector do AppComponent.
 
 9) Compile e execute a aplicação:
 
