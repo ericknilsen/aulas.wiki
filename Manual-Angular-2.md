@@ -57,6 +57,8 @@ Em ‘scripts’ temos os comandos que executaremos para compilar e inicializar 
 npm install
 ```
 
+Este comando irá instalar as dependências definidas no passo anterior, tais como _angular2_ e _bootstrap_
+
 5) Crie o arquivo de configuração do TypeScript e acrescende o seguinte conteúdo:
 
 ```script
@@ -81,6 +83,9 @@ touch tsconfig.json
   ]
 }
 ```
+
+O arquivo acima define as configurações do projeto, como por exemplo _"outDir": "app/js"_ que inclui todos os arquivos .js (JavaScript) e .map (mapeamento) gerados pela compilação do TypeScript dentro do diretório _app/js_. Do ponto de vista da organização do código, é útil separar tais arquivos dos arquivos .ts (TypeScript), pois apenas os arquivos .ts devem ser alterados. 
+
 6) Monte um componente conforme os passos a seguir:
 
 6.1) Crie o diretório 'app' dentro de 'exemplo-angular2'
@@ -106,6 +111,12 @@ import {Component} from 'angular2/core';
 export class AppComponent{}
 ```
 
+Um componente é uma classe TypeScript que utiliza a anotação @Component contendo uma quantidade variável de atributos. Neste exemplo, temos dois:
+- selector: contém o nome da tag que pode ser referenciada dentro de uma página html para carregar a view associada ao component.
+- template: contém o conteúdo da view associada ao component.
+
+Em particular, este componente não possui um comportamento associado, já que a classe está vazia.
+
 7) Crie o arquivo de inicialização _app/boot.ts_ e acrescende o seguinte conteúdo:
 
 ```script
@@ -119,6 +130,8 @@ import {AppComponent} from './app-component'
 bootstrap(AppComponent);
 ```
 
+Este arquivo irá inicializar a aplicação e possíveis dependências que sejam necessárias utilizando o método _bootstrap()_ (que não tem nada a ver com o framework Bootstrap para criação de layouts responsivos).
+
 8) Crie o arquivo _index.html_ na raiz da aplicação e acrescende o seguinte conteúdo:
 
 ```script
@@ -130,7 +143,7 @@ touch index.html
 <html>
  
   <head>
-    <title>Angular 2 QuickStart</title>
+    <title>Angular 2 - Primeira Aplicação</title>
  
     <!-- 1. Carregam as bibliotecas da aplicação -->
     <script src="node_modules/angular2/bundles/angular2-polyfills.js"></script>
@@ -161,13 +174,21 @@ touch index.html
 </html>
 ```
 
+Esta página será a primeira carregada na aplicação e possui três partes importantes:
+- Carregamento das bibliotecas necessárias à aplicação, como as do Algular2 e Bootstrap (que ainda não adicionamos).
+- Configuração do SistemJS, responsável pelo carregamento assíncrono dos arquivos. Repare que o arquivo boot.ts criado no passo anterior é carregado.
+- Exibição da aplicação, que utiliza a tag _<meu-app>_ definida no atributo selector do AppComponent.
+
 9) Compile e execute a aplicação:
+
 ```script
 npm run tsc
 npm start
 ```
 
-10) Modifique o arquitvo _app-component.ts_:
+O primeiro comando compila a aplicação, gerando os arquivos .js e .map, e o segundo a executa.
+
+10) Modifique o arquivo _app-component.ts_:
 
 ```typescript
 import {Component} from 'angular2/core';
@@ -185,6 +206,8 @@ export class AppComponent{
     }
 }
 ```
+
+
 
 11) Crie o arquivo _app/view/pagina.html_ com o seguinte conteúdo:
 
