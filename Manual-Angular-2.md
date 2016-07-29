@@ -207,7 +207,9 @@ export class AppComponent{
 }
 ```
 
-
+O código acima apresenta duas modificações:
+- A primeira substitui o atributo _template_ por _templateUrl_, permitindo que a view seja inserida em um arquivo distinto do componente.
+- A segunda implementa o comportamento no componente através do método _incrementar()_, que modifica o valor do atributo _total_.
 
 11) Crie o arquivo _app/view/pagina.html_ com o seguinte conteúdo:
 
@@ -223,3 +225,5 @@ export class AppComponent{
     </body>
 </html>
 ```
+
+A nova página adiciona um evento ao botão utilizando o elemento _(click)_, que captura o clique e chama o método _incrementar()_ do component. 
