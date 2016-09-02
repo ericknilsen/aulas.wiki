@@ -163,7 +163,7 @@ touch index.html
           }
         }
       });
-      System.import('app/boot').then(null, console.error.bind(console));
+      System.import('app/js/boot').then(null, console.error.bind(console));
     </script>
  
   </head>
