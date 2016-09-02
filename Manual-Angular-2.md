@@ -51,7 +51,7 @@ O comando acima criará um arquivo chamado _package.json_ no diretório raiz da 
 
 Em ‘scripts’ temos os comandos que executaremos para compilar e inicializar nosso servidor local, e em ‘dependencies’ e ‘devDependencies’ temos informações das bibliotecas a serem incluídas e utilizadas no projeto.
 
-Perceba que o comando _start_ cria uma concorrência entre os comandos _npm run tsc:w_ e _npm run lite_. Em particular, o parâmetro w (_watch mode_) habilita o modo de escuta da compilador, isto é, alterações nos arquivos do projeto serão automaticamente percebidas pelo servidor de aplicação.
+Perceba que o comando _start_ cria uma concorrência entre os comandos _npm run tsc:w_ e _npm run lite_. Em particular, o parâmetro w (_watch mode_) habilita o modo de escuta do compilador, isto é, alterações nos arquivos do projeto serão automaticamente percebidas pelo servidor de aplicação.
 
 4) Baixe as bibliotecas:
 
