@@ -1,6 +1,6 @@
 ## Manual: criando uma aplicação completa
 
-O objetivo deste manual é descrever os passos para a criação de uma aplicação completa que será utilizada nas disciplinas ministradas pelo professor [Erick Souza](http://lattes.cnpq.br/8320305785824832). A aplicação será construída conforme arquitetura da figura abaixo:
+O objetivo deste manual é descrever os passos para a criação de uma aplicação SPA completa que será utilizada nas disciplinas ministradas pelo professor [Erick Souza](http://lattes.cnpq.br/8320305785824832). A aplicação será construída conforme arquitetura da figura abaixo:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/app/app01.png)
 
