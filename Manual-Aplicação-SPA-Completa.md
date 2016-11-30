@@ -52,7 +52,6 @@ import javax.ws.rs.Produces;
 
 import br.unifor.bean.MeuBeanRemote;
 import br.unifor.entity.Empregado;
-import br.unifor.restful.model.EmpregadoVO;
 
 @Stateless
 @Path("/empregado")
@@ -64,39 +63,21 @@ public class EmpregadoResource {
     @Path("{id}")
     @GET
     @Produces("application/json")
-    public EmpregadoVO buscar(@PathParam("id") Long id) {
+    public Empregado buscar(@PathParam("id") Long id) {
         Empregado emp = meuBean.buscarEmpregado(id);
 
-        EmpregadoVO empregadoVO = new EmpregadoVO();
-        empregadoVO.setId(emp.getId());
-        empregadoVO.setNome(emp.getNome());
+        Empregado empregado = new Empregado();
+        empregado.setId(emp.getId());
+        empregado.setNome(emp.getNome());
 
-        return empregadoVO;
+        return empregado;
     }
-}
-```
-
-1.2) Crie a classe EmpregadoVO utilizando a anotação @XmlRootElement para representar objetos JSON
-
-```java
-package br.unifor.restful.model;
-
-import javax.xml.bind.annotation.XmlRootElement;
-
-@XmlRootElement
-public class EmpregadoVO {
-    
-    private Long id;
-    
-    private String nome;
-
-    //gets and sets
 }
 ```
 
 2) No módulo EJB:
 
-2.1) Implemente o método buscarEmpregado no MeuBean
+2.1) Implemente o método buscarEmpregado em _MeuBean_
 
 ```java
 @Override
