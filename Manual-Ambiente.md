@@ -80,9 +80,9 @@ sudo /etc/init.d/postgresql restart
 /home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 
 # Instalação do editor VSCode
-wget -O VSCode.zip https://go.microsoft.com/fwlink/?LinkID=620884; 
-unzip VSCode.zip; 
-rm VSCode.zip;
+wget -O VSCode.tar.gz https://go.microsoft.com/fwlink/?LinkID=620884; 
+tar -xvzf VSCode.tar.gz; 
+rm VSCode.tar.gz;
 sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 
 # Instalação do NodeJS e atualização do NPM
