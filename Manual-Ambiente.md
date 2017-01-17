@@ -86,9 +86,13 @@ rm VSCode.tar.gz;
 sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 
 # Instalação do NodeJS e atualização do NPM
+sudo apt-get install curl
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 npm install npm -g
+
+cd ..
+sudo chmod -R 777 Tools
 ```
 
 3) Execute o script
