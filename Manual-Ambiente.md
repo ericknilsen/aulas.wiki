@@ -89,7 +89,7 @@ sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
 sudo apt-get install curl
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
-npm install npm -g
+sudo npm install npm -g
 
 cd ..
 sudo chmod -R 777 Tools
