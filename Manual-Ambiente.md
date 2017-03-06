@@ -76,14 +76,14 @@ sudo echo "host all all all password" >> $PG_HBA_CONF
 sudo /etc/init.d/postgresql restart
 
 # Criação dos usuários do JBoss
-/home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
-/home/treinamento/Tools/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
+$(pwd)/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
+$(pwd)/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 
 # Instalação do editor VSCode
 wget -O VSCode.tar.gz https://go.microsoft.com/fwlink/?LinkID=620884; 
 tar -xvzf VSCode.tar.gz; 
 rm VSCode.tar.gz;
-sudo ln -s /home/treinamento/Tools/VSCode-linux-x64/code /usr/local/bin/code;
+sudo ln -s $(pwd)/VSCode-linux-x64/code /usr/local/bin/code;
 
 # Instalação do NodeJS e atualização do NPM
 sudo apt-get install curl
