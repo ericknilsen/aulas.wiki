@@ -2,7 +2,7 @@
 
 ### Configuração do projeto:
 
-1) Importe o arquivo _com.sun.jersey.core_1.1.0.0_1-9.jar_ na biblioteca do projeto 
+1) Certifique-se de que o arquivo _com.sun.jersey.core_1.1.0.0_1-9.jar_ esteja na biblioteca do projeto. 
 
 2) Crie a classe _br.gov.dataprev.resources.HelloWorldResource_ 
 
