@@ -1,6 +1,6 @@
-## Manual para criação de um serviço REST com Jersey no Weblogic
+## Criação de um serviço REST com Jersey no Weblogic
 
-# Configuração do projeto:
+### Configuração do projeto:
 
 1) Importe o arquivo _com.sun.jersey.core_1.1.0.0_1-9.jar_ na biblioteca do projeto 
 
@@ -46,4 +46,4 @@ public class HelloWorldResource {
 4) Acesse a url do serviço:
 http://localhost:7001/projeto-web/rest/helloworld
 
-# Documentação da API REST:
+### Documentação da API REST:
