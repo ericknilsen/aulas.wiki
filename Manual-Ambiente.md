@@ -54,7 +54,7 @@ rm eclipse.tar.gz;
 sudo apt-get install -y python-software-properties
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install -y oracle-java7-installer
+sudo apt-get install -y oracle-java8-installer
 
 # Instalação e configuração do JBoss
 wget -O jboss-as-7.1.1.Final.tar.gz http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
