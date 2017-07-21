@@ -66,10 +66,10 @@ mv postgresql.jar jboss-as-7.1.1.Final/standalone/deployments
 # Instalação e configuração do PostgreSQL
 sudo apt-get install -q -y postgresql pgadmin3
 sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
-POSTGRESQL_CONF="/etc/postgresql/9.6/main/postgresql.conf"
+POSTGRESQL_CONF="/etc/postgresql/9.5/main/postgresql.conf"
 sudo chmod 777 $POSTGRESQL_CONF
 sudo sed -i "59s/.*/listen_addresses = '*'/" $POSTGRESQL_CONF
-PG_HBA_CONF="/etc/postgresql/9.6/main/pg_hba.conf"
+PG_HBA_CONF="/etc/postgresql/9.5/main/pg_hba.conf"
 sudo chmod 777 $PG_HBA_CONF
 sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
