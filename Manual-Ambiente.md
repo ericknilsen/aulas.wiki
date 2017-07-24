@@ -75,10 +75,11 @@ $(pwd)/wildfly-10.1.0.Final/bin/add-user.sh -a 'user' 'treinamento'
 # Instalação e configuração do PostgreSQL
 sudo apt-get install -q -y postgresql pgadmin3
 sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
-POSTGRESQL_CONF="/etc/postgresql/9.5/main/postgresql.conf"
+POSTGRESQL_DIR="$(find /etc/postgresql -type d | grep main)"
+POSTGRESQL_CONF=$POSTGRESQL_DIR"/postgresql.conf"
 sudo chmod 777 $POSTGRESQL_CONF
 sudo sed -i "59s/.*/listen_addresses = '*'/" $POSTGRESQL_CONF
-PG_HBA_CONF="/etc/postgresql/9.5/main/pg_hba.conf"
+PG_HBA_CONF=$POSTGRESQL_DIR"/pg_hba.conf"
 sudo chmod 777 $PG_HBA_CONF
 sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
