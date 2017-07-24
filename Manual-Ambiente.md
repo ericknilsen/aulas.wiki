@@ -45,6 +45,11 @@ $ cd Tools
 2) Dentro do diretório, crie o script _configure.sh_ com o seguinte conteúdo 
 
 ```shell
+
+# Configurando a saída de log
+exec > meuLog.log 2>&1
+set -x
+
 # Download do Eclipse
 wget -O eclipse.tar.gz http://eclipse.c3sl.ufpr.br/technology/epp/downloads/release/luna/SR2/eclipse-jee-luna-SR2-linux-gtk-x86_64.tar.gz; 
 tar -xvzf eclipse.tar.gz; 
