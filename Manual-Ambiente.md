@@ -57,11 +57,15 @@ sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
 
 # Instalação e configuração do JBoss
-wget -O jboss-as-7.1.1.Final.tar.gz http://download.jboss.org/jbossas/7.1/jboss-as-7.1.1.Final/jboss-as-7.1.1.Final.tar.gz
-tar -xvzf jboss-as-7.1.1.Final.tar.gz
-rm jboss-as-7.1.1.Final.tar.gz
+wget -O wildfly-10.1.0.Final.tar.gz http://download.jboss.org/wildfly/10.1.0.Final/wildfly-10.1.0.Final.tar.gz
+tar -xvzf wildfly-10.1.0.Final.tar.gz
+rm wildfly-10.1.0.Final.tar.gz
 wget -O postgresql.jar https://jdbc.postgresql.org/download/postgresql-9.4-1205.jdbc4.jar
-mv postgresql.jar jboss-as-7.1.1.Final/standalone/deployments
+mv postgresql.jar wildfly-10.1.0.Final/standalone/deployments
+
+# Criação dos usuários do JBoss
+$(pwd)/wildfly-10.1.0.Final/bin/add-user.sh 'admin' 'treinamento'
+$(pwd)/wildfly-10.1.0.Final/bin/add-user.sh -a 'user' 'treinamento'
 
 # Instalação e configuração do PostgreSQL
 sudo apt-get install -q -y postgresql pgadmin3
@@ -74,10 +78,6 @@ sudo chmod 777 $PG_HBA_CONF
 sudo sed -i "85s/.*/local all postgres trust/" $PG_HBA_CONF
 sudo echo "host all all all password" >> $PG_HBA_CONF
 sudo /etc/init.d/postgresql restart
-
-# Criação dos usuários do JBoss
-$(pwd)/jboss-as-7.1.1.Final/bin/add-user.sh 'admin' 'treinamento'
-$(pwd)/jboss-as-7.1.1.Final/bin/add-user.sh -a 'user' 'treinamento'
 
 # Instalação do editor VSCode
 wget -O VSCode.tar.gz https://go.microsoft.com/fwlink/?LinkID=620884; 
