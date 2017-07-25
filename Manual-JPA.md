@@ -23,9 +23,9 @@ _$ pgadmin3_
 
 4) Insira as credenciais de acesso e clique em Administration Console:
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa03.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente05.png)
 
-5) Na aba Profiles, clique em Datasources para adicionar um novo:
+5) Selecione o caminho _Configuration -> Subsystems -> Datasources -> NonXA_:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
