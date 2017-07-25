@@ -37,7 +37,7 @@ _$ pgadmin3_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa06.png)
 
-8) Informe os dados da conexão (login e senha do banco):
+8) Informe nome, login e senha do banco:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa07.png)
 
