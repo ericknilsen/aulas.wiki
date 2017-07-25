@@ -29,7 +29,7 @@ _$ pgadmin3_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa04.png)
 
-6) Clique em Add e informe o nome e o nome JNDI:
+6) Clique em Add e informe o tipo do Datasource, conforme a figura:
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa05.png)
 
@@ -37,17 +37,13 @@ _$ pgadmin3_
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa06.png)
 
-8) Informe os dados da conexão:
+8) Informe os dados da conexão (login e senha do banco):
 
 ![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa07.png)
 
-9) Habilite o datasource criado:
-
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
-
 10) Teste a conexão:
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa09.png)
+![](https://github.com/ericknilsen/aulas/blob/master/manuais/jpa/jpa08.png)
 
 
 ### Testando uma aplicação
