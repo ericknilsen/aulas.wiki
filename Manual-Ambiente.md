@@ -132,5 +132,5 @@ $ sudo sh configure.sh | tee -a logfile
 
 9) Inicie o servidor e verifique se ele está funcionando corretamente, acessando o endereço [http://localhost:8080/](http://localhost:8080/). 
 
-![](https://github.com/ericknilsen/aulas/blob/master/manuais/ambiente/ambiente05.png)
+
 
