@@ -2,7 +2,7 @@
 
 1) Crie uma estrutura de diretórios (e.g. _ExemploAngularJS/js_) 
 
-2) Abra o _Sublime Text_ e importe o diretório criado
+2) Abra o _VSCode_ e importe o diretório criado
 
 3) Crie o arquivo _main.js_ na pasta _ExemploAngularJS/js_ e insira o código abaixo para instanciar um módulo:
 
