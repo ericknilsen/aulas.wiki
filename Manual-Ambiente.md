@@ -85,6 +85,7 @@ wget -O VSCode.tar.gz https://go.microsoft.com/fwlink/?LinkID=620884;
 tar -xvzf VSCode.tar.gz; 
 rm VSCode.tar.gz;
 sudo ln -s $(pwd)/VSCode-linux-x64/code /usr/local/bin/code;
+sudo apt-get install libgconf-2-4
 
 # Instalação do NodeJS e atualização do NPM
 sudo apt-get install curl
