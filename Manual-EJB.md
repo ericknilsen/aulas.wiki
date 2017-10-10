@@ -86,7 +86,7 @@ public class JndiUtils {
         Hashtable env = new Hashtable();
         env.put(Context.INITIAL_CONTEXT_FACTORY,"org.jboss.naming.remote.client.InitialContextFactory");
         env.put(Context.URL_PKG_PREFIXES, "org.jboss.naming:org.jnp.interfaces");
-        env.put(Context.PROVIDER_URL, "remote://localhost:4447");
+        env.put(Context.PROVIDER_URL,"http-remoting://localhost:8080");
         env.put(Context.SECURITY_PRINCIPAL, "user");  
         env.put(Context.SECURITY_CREDENTIALS, "treinamento");
         env.put("jboss.naming.client.ejb.context", true);
