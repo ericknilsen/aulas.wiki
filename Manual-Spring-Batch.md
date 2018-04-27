@@ -144,8 +144,34 @@ $ mkdir -p src/main/java/hello
 
 </project>
 ```
+O arquivo _pom.xml_ contém as dependências do projeto que serão baixadas e configuradas pelo Maven.
 
-3) 
+3) Configuração da persistência de dados
+
+3.1) Crie o arquivo _src/main/resources/sample-data.csv_ com o seguinte conteúdo:
+
+```
+Jill,Doe
+Joe,Doe
+Justin,Doe
+Jane,Doe
+John,Doe
+```
+
+3.2) Crie o arquivo _src/main/resources/schema-all.sql_ com o seguinte conteúdo:
+
+```
+DROP TABLE people IF EXISTS;
+
+CREATE TABLE people  (
+    person_id BIGINT IDENTITY NOT NULL PRIMARY KEY,
+    first_name VARCHAR(20),
+    last_name VARCHAR(20)
+);
+```
+
+
+
 
 ### Referências
 
