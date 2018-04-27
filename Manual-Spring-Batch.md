@@ -84,7 +84,7 @@ $ sudo sh configure.sh | tee -a logfile
 
 ### Criando a primeira aplicação
 
-1) Dentro da pasta do projeto crie a seguinte estrutura de diretório:
+1) Dentro da pasta do projeto, crie a seguinte estrutura de diretório:
 ```
 └── src
     └── main
@@ -92,7 +92,7 @@ $ sudo sh configure.sh | tee -a logfile
             └── hello
 ```
 ```shell
-mkdir -p src/main/java/hello
+$ mkdir -p src/main/java/hello
 ```
 
 2) Na raiz do projeto, crie o arquivo _pom.xml_ com o seguinte conteúdo:
@@ -141,6 +141,9 @@ mkdir -p src/main/java/hello
 </project>
 ```
 
+3) 
+
 ### Referências
 
-* https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
+* [Spring Documentation](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/)
+* [Maven Proxy Settings](https://maven.apache.org/settings.html)
