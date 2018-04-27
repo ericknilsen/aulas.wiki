@@ -52,6 +52,10 @@ sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
 
+# Instalação do Maven
+apt-cache search maven
+sudo apt-get install maven
+
 # Instalação e configuração do PostgreSQL
 sudo apt-get install -q -y postgresql pgadmin3
 sudo -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'postgres';"
