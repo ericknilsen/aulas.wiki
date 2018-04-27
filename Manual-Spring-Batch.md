@@ -85,12 +85,12 @@ $ sudo sh configure.sh | tee -a logfile
 ### Criando a primeira aplicação
 
 1) Cria a seguinte estrutura de diretório:
-
+```
 └── src
     └── main
         └── java
             └── hello
-
+```
 ```shell
 mkdir -p src/main/java/hello
 ```
