@@ -82,6 +82,16 @@ sudo chmod -R 777 Tools
 $ sudo sh configure.sh | tee -a logfile
 ```
 
+### Criando a primeira aplicação
+
+1) Cria a seguinte estrutura de diretório:
+
+
+```shell
+mkdir -p src/main/java/hello
+```
+
+
 ### Referências
 
 * https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
