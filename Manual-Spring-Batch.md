@@ -148,7 +148,9 @@ O arquivo _pom.xml_ contém as dependências do projeto que serão baixadas e co
 
 3) Configuração da persistência de dados
 
-3.1) Crie o arquivo _src/main/resources/sample-data.csv_ com o seguinte conteúdo:
+Inicialmente, a persistência de dados será realizada utilizando o HSQLDB (HyperSQL DataBase). Por padrão, o Spring utiliza o HSQLDB armazenando os dados em memória. 
+
+* Crie o arquivo _src/main/resources/sample-data.csv_ com o seguinte conteúdo:
 
 ```
 Jill,Doe
@@ -157,8 +159,9 @@ Justin,Doe
 Jane,Doe
 John,Doe
 ```
+Este arquivo contém os registros de nome e sobrenome que serão carregados em uma tabela de banco de dados de pessoas.
 
-3.2) Crie o arquivo _src/main/resources/schema-all.sql_ com o seguinte conteúdo:
+* Crie o arquivo _src/main/resources/schema-all.sql_ com o seguinte conteúdo:
 
 ```
 DROP TABLE people IF EXISTS;
@@ -169,8 +172,9 @@ CREATE TABLE people  (
     last_name VARCHAR(20)
 );
 ```
+Os dados do arquivo anterior serão carregados nessa tabela.
 
-
+Em sua configuração padrão, o Spring executa _schema-@@platforma@@.sql_ para gerar o esquema. Ao utilizar _-all_, informamos ao Spring que o esquema poderá ser gerado em qualquer plataforma. Neste momento, será utilizado o esquema do HSQLDB.  
 
 
 ### Referências
