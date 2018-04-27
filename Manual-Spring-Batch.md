@@ -176,6 +176,94 @@ Os dados do arquivo anterior serão carregados nessa tabela.
 
 Em sua configuração padrão, o Spring executa _schema-@@platforma@@.sql_ para gerar o esquema. Ao utilizar _-all_, informamos ao Spring que o esquema poderá ser gerado em qualquer plataforma. Neste momento, será utilizado o esquema do HSQLDB.  
 
+3) Criação das classes do projeto
+
+* Crie a classe _src/main/java/hello/Person.java_ para encapsular os dados de pessoas vindos do banco.
+
+```java
+package hello;
+
+public class Person {
+
+    private String lastName;
+    private String firstName;
+
+    public Person() {
+    }
+
+    public Person(String firstName, String lastName) {
+        this.firstName = firstName;
+        this.lastName = lastName;
+    }
+
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
+    }
+
+    public String getFirstName() {
+        return firstName;
+    }
+
+    public String getLastName() {
+        return lastName;
+    }
+
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
+
+    @Override
+    public String toString() {
+        return "firstName: " + firstName + ", lastName: " + lastName;
+    }
+
+}
+```
+
+* Crie um _ItemProcessor_ para o job em _src/main/java/hello/PersonItemProcessor.java_ com o seguinte conteúdo:
+
+```java
+package hello;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import org.springframework.batch.item.ItemProcessor;
+
+public class PersonItemProcessor implements ItemProcessor<Person, Person> {
+
+    private static final Logger log = LoggerFactory.getLogger(PersonItemProcessor.class);
+
+    @Override
+    public Person process(final Person person) throws Exception {
+        final String firstName = person.getFirstName().toUpperCase();
+        final String lastName = person.getLastName().toUpperCase();
+
+        final Person transformedPerson = new Person(firstName, lastName);
+
+        log.info("Converting (" + person + ") into (" + transformedPerson + ")");
+
+        return transformedPerson;
+    }
+
+}
+```
+
+O _Processor_ é um componente que realiza a lógica de negócio para um _Step_. Por sua vez, o _Step_ é um objeto que representa um passo individual de um Job. Em Xml, a estrutura ficaria da seguinte forma:
+
+```xml
+<job id="peopleJob">
+  <step id="step1">
+    <tasklet>
+      <chunk processor="personItemProcessor"... />
+    </tasklet>
+ </step>
+</job>
+```
+
+A figura a seguir ilustra a os relacionamentos entre Job, Step e Processor:
+
+
 
 ### Referências
 
