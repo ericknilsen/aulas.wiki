@@ -71,3 +71,7 @@ sudo chmod -R 777 Tools
 ```shell
 $ sudo sh configure.sh | tee -a logfile
 ```
+
+### Referências
+
+* https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/
