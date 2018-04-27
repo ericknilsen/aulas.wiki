@@ -25,6 +25,16 @@ $ sudo apt-get install gcc
 $ sudo apt-get install make
 ```
 
+5) Na máquina virtual, acesse o menu Dispositivos -> Inserir imagem do CD dos adicionais para convidado...
+ 
+6) No terminal, navegue até o diretório montado e digite
+
+```shell
+$ sudo ./VBoxLinuxAdditions.run
+```
+
+7) Reinicie a VM
+
 ### Configurando o ambiente de desenvolvimento
 
 1) Crie um diretório e navegue para dentro dele 
