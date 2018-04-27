@@ -263,6 +263,8 @@ O _Processor_ é um componente que realiza a lógica de negócio para um _Step_.
 
 A figura a seguir ilustra a os relacionamentos entre Job, Step e Processor:
 
+A lógica de negócio da classe _PersonItemProcessor_ consiste em transformar o objeto em outro com os dados em caixa alta.
+
 
 
 ### Referências
