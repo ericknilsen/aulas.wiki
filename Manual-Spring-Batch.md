@@ -367,6 +367,11 @@ Vamos começar analisando as anotações utilizadas:
 * _@Autowired_ permite que o Spring injete dependências na classe. Neste exemplo, _jobBuilderFactory_ e _stepBuilderFactory_ serão instanciados pelo container.
 
 
+Métodos:
+
+* _reader()_ realiza a leitura dos dados para o processamento do 
+* __
+
 
 ### Referências
 
