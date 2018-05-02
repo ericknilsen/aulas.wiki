@@ -362,15 +362,16 @@ Vamos começar analisando as anotações utilizadas:
 
 * _@EnableBatchProcessing_ habilita features do Spring Batch, tais como o banco de dados baseado em memória (HSQLDB) utilizado nesse exemplo, além de configurações básicas para a criação do Job. Isso permite que o programador se preocupe apenas com as regras de negócio.  
 
-* _@Bean_ torna o objeto retornado pelo método gerenciado pelo container.
+* _@Bean_ cria um bean de configuração gerenciado pelo container. 
 
 * _@Autowired_ permite que o Spring injete dependências na classe. Neste exemplo, _jobBuilderFactory_ e _stepBuilderFactory_ serão instanciados pelo container.
 
 
 Métodos:
 
-* _reader()_ realiza a leitura dos dados para o processamento do 
-* __
+* _reader()_ lê dos dados do arquivo _sample-data.csv_ para o processamento do Job.
+* _processor()_ realiza o processamento das regras do Job. Aqui é executado o método _process()_ de _PersonItemProcessor_ criado no passo anterior.
+* _writer(DataSource dataSource)_ grava os dados processados em uma tabela por meio de um _DataSource_ injetado. 
 
 
 ### Referências
