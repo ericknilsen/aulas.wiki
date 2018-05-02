@@ -383,8 +383,8 @@ Métodos:
 Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos realizar algumas alterações:
 
 * Alterar o banco de HSQLDB para PostgreSql, realizando a persistência em disco.  
-* Criar um novo step para copiar os dados da tabela _people_ para a _new/_people_.
-* Criar um novo step para remover os dados da tabela _people_ anterior.
+* Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
+* Criar um novo step para remover os dados da tabela _people_.
 
 ### Referências
 
