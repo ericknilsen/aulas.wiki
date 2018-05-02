@@ -371,7 +371,7 @@ Métodos:
 
 * _reader()_ lê dos dados do arquivo _sample-data.csv_ para o processamento do Job.
 * _processor()_ realiza o processamento das regras do Job. Aqui é executado o método _process()_ de _PersonItemProcessor_ criado no passo anterior.
-* _writer(DataSource dataSource)_ grava os dados processados em uma tabela por meio de um _DataSource_ injetado. 
+* _writer(DataSource dataSource)_ grava os dados processados em uma tabela por meio de um _DataSource_ injetado pela anotação _@EnableBatchProcessing_. 
 
 
 ### Referências
