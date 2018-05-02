@@ -362,6 +362,10 @@ Vamos começar analisando as anotações utilizadas:
 
 _@EnableBatchProcessing_ habilita features do Spring Batch, tais como o banco de dados baseado em memória (HSQLDB) utilizado nesse exemplo, além de configurações básicas para a criação do Job. Isso permite que o programador se preocupe apenas com as regras de negócio.  
 
+_@Bean_ torna o objeto retornado pelo método gerenciado pelo container.
+
+_@Autowired_ permite que o Spring injete dependências na classe. Neste exemplo, _jobBuilderFactory_ e _stepBuilderFactory_ serão instanciados pelo container.
+
 
 
 ### Referências
