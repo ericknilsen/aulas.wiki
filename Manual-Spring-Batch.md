@@ -176,7 +176,7 @@ Os dados do arquivo anterior serão carregados nessa tabela.
 
 Em sua configuração padrão, o Spring executa _schema-@@platforma@@.sql_ para gerar o esquema. Ao utilizar _-all_, informamos ao Spring que o esquema poderá ser gerado em qualquer plataforma. Neste momento, será utilizado o esquema do HSQLDB.  
 
-3) Criação das classes do projeto
+4) Criação das classes do projeto
 
 * Crie a classe _src/main/java/hello/Person.java_ para encapsular os dados de pessoas vindos do banco.
 
@@ -358,7 +358,7 @@ public class BatchConfiguration {
 
 Vamos começar analisando as anotações utilizadas:
 
- _@Configuration_ indica que a classe contém definições de beans, ou seja, métodos anotados com _@Bean_. Uma classe anotada com _@Configuration_ é implicitamente anotada com um _@Component_. A diferença que existe quando se utiliza _@Configuration_ é que um método anotado com _@Bean_ pode ser chamado por outro método anotado com _@Bean_.
+- _@Configuration_ indica que a classe contém definições de beans, ou seja, métodos anotados com _@Bean_. Uma classe anotada com _@Configuration_ é implicitamente anotada com um _@Component_. A diferença que existe quando se utiliza _@Configuration_ é que um método anotado com _@Bean_ pode ser chamado por outro método anotado com _@Bean_.
 
 _@EnableBatchProcessing_ habilita features do Spring Batch, tais como o banco de dados baseado em memória (HSQLDB) utilizado nesse exemplo, além de configurações básicas para a criação do Job. Isso permite que o programador se preocupe apenas com as regras de negócio.  
 
