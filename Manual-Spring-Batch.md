@@ -376,6 +376,16 @@ Métodos:
 * _step1(JdbcBatchItemWriter<Person> writer)_ define um Step, que contém um _reader_, um _processor_ e um _writer_. A chamada _chunk(10)_ indica quantos dados serão escritos por vez.
 
 
+### Empacotando e executando a aplicação
+
+### Aplicando configurações customizadas
+
+Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos realizar algumas alterações:
+
+* Alterar o banco de HSQLDB para PostgreSql, realizando a persistência em disco.  
+* Criar um novo step para copiar os dados da tabela _people_ para a _new/_people_.
+* Criar um novo step para remover os dados da tabela _people_ anterior.
+
 ### Referências
 
 * [Spring Documentation](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/)
