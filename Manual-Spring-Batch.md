@@ -358,13 +358,13 @@ public class BatchConfiguration {
 
 Vamos começar analisando as anotações utilizadas:
 
-- _@Configuration_ indica que a classe contém definições de beans, ou seja, métodos anotados com _@Bean_. Uma classe anotada com _@Configuration_ é implicitamente anotada com um _@Component_. A diferença que existe quando se utiliza _@Configuration_ é que um método anotado com _@Bean_ pode ser chamado por outro método anotado com _@Bean_.
+* _@Configuration_ indica que a classe contém definições de beans, ou seja, métodos anotados com _@Bean_. Uma classe anotada com _@Configuration_ é implicitamente anotada com um _@Component_. A diferença que existe quando se utiliza _@Configuration_ é que um método anotado com _@Bean_ pode ser chamado por outro método anotado com _@Bean_.
 
-_@EnableBatchProcessing_ habilita features do Spring Batch, tais como o banco de dados baseado em memória (HSQLDB) utilizado nesse exemplo, além de configurações básicas para a criação do Job. Isso permite que o programador se preocupe apenas com as regras de negócio.  
+* _@EnableBatchProcessing_ habilita features do Spring Batch, tais como o banco de dados baseado em memória (HSQLDB) utilizado nesse exemplo, além de configurações básicas para a criação do Job. Isso permite que o programador se preocupe apenas com as regras de negócio.  
 
-_@Bean_ torna o objeto retornado pelo método gerenciado pelo container.
+* _@Bean_ torna o objeto retornado pelo método gerenciado pelo container.
 
-_@Autowired_ permite que o Spring injete dependências na classe. Neste exemplo, _jobBuilderFactory_ e _stepBuilderFactory_ serão instanciados pelo container.
+* _@Autowired_ permite que o Spring injete dependências na classe. Neste exemplo, _jobBuilderFactory_ e _stepBuilderFactory_ serão instanciados pelo container.
 
 
 
