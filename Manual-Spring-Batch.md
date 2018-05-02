@@ -372,6 +372,8 @@ Métodos:
 * _reader()_ lê dos dados do arquivo _sample-data.csv_ para o processamento do Job.
 * _processor()_ realiza o processamento das regras do Job. Aqui é executado o método _process()_ de _PersonItemProcessor_ criado no passo anterior.
 * _writer(DataSource dataSource)_ grava os dados processados em uma tabela por meio de um _DataSource_ injetado pela anotação _@EnableBatchProcessing_. 
+* _importUserJob(JobCompletionNotificationListener listener, Step step1)_ define o Job, indicando quais Steps serão executados. Neste exemplo, temos apenas um Step, definido no método seguinte, mas poderíamos ter vários. Nesta definição é necessário um incrementer, pois os jobs utilizam uma base de dados para manter o estado de execução.
+* _step1(JdbcBatchItemWriter<Person> writer)_ define um Step, que contém um _reader_, um _processor_ e um _writer_. A chamada _chunk(10)_ indica quantos dados serão escritos por vez.
 
 
 ### Referências
