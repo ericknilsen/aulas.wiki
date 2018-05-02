@@ -378,9 +378,9 @@ Métodos:
 
 ### Empacotando e executando a aplicação
 
-### Aplicando configurações customizadas
+### Customizando a aplicação
 
-Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos realizar algumas alterações:
+Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos realizar algumas alterações na configuração e no exemplo:
 
 * Alterar o banco de HSQLDB para PostgreSql, realizando a persistência em disco.  
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
