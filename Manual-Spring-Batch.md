@@ -419,6 +419,23 @@ public class JobCompletionNotificationListener extends JobExecutionListenerSuppo
 
 O objeto jdbcTemplate é injetado para permitir a execução da consulta Sql que irá verificar os registros inseridos na base de dados após a execução do Job, indicado pelo status _BatchStatus.COMPLETED_. Outras ações poderiam ser configuradas em caso de falha na execução do Job, cujo status seria _BatchStatus.FAILED_.
 
+* Crie a classe _src/main/java/hello/Application.java_ para executar a aplicação:
+
+```java
+package hello;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Application {
+
+    public static void main(String[] args) throws Exception {
+        SpringApplication.run(Application.class, args);
+    }
+}
+```
+
 
 
 ### Empacotando e executando a aplicação
