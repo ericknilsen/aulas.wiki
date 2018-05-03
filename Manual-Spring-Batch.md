@@ -437,8 +437,38 @@ public class Application {
 ```
 
 
+### Empacotando e executando a aplicação:
 
-### Empacotando e executando a aplicação
+1) Para compilar o projeto:
+```shell
+$ mvn compile
+```
+
+2) Para empacotar o projeto em um jar:
+```shell
+$ mvn package
+```
+
+3) Para executar a aplicação:
+```shell
+$ java -jar target/gs-batch-processing-0.1.0.jar
+```
+
+A saída da execução deve conter:
+
+```
+Converting (firstName: Jill, lastName: Doe) into (firstName: JILL, lastName: DOE)
+Converting (firstName: Joe, lastName: Doe) into (firstName: JOE, lastName: DOE)
+Converting (firstName: Justin, lastName: Doe) into (firstName: JUSTIN, lastName: DOE)
+Converting (firstName: Jane, lastName: Doe) into (firstName: JANE, lastName: DOE)
+Converting (firstName: John, lastName: Doe) into (firstName: JOHN, lastName: DOE)
+Found <firstName: JILL, lastName: DOE> in the database.
+Found <firstName: JOE, lastName: DOE> in the database.
+Found <firstName: JUSTIN, lastName: DOE> in the database.
+Found <firstName: JANE, lastName: DOE> in the database.
+Found <firstName: JOHN, lastName: DOE> in the database.
+```
+
 
 ### Customizando a aplicação
 
