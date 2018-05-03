@@ -376,6 +376,49 @@ Métodos:
 * _step1(JdbcBatchItemWriter<Person> writer)_ define um Step, que contém um _reader_, um _processor_ e um _writer_. A chamada _chunk(10)_ indica quantos dados serão escritos por vez.
 
 
+* Crie a classe _src/main/java/hello/JobCompletionNotificationListener.java_ para configurar notificações após a execução do Job:
+
+```java
+package hello;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.batch.core.BatchStatus;
+import org.springframework.batch.core.JobExecution;
+import org.springframework.batch.core.listener.JobExecutionListenerSupport;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.jdbc.core.JdbcTemplate;
+import org.springframework.stereotype.Component;
+
+@Component
+public class JobCompletionNotificationListener extends JobExecutionListenerSupport {
+
+	private static final Logger log = LoggerFactory.getLogger(JobCompletionNotificationListener.class);
+
+	private final JdbcTemplate jdbcTemplate;
+
+	@Autowired
+	public JobCompletionNotificationListener(JdbcTemplate jdbcTemplate) {
+		this.jdbcTemplate = jdbcTemplate;
+	}
+
+	@Override
+	public void afterJob(JobExecution jobExecution) {
+		if(jobExecution.getStatus() == BatchStatus.COMPLETED) {
+			log.info("!!! JOB FINISHED! Time to verify the results");
+
+			jdbcTemplate.query("SELECT first_name, last_name FROM people",
+				(rs, row) -> new Person(
+					rs.getString(1),
+					rs.getString(2))
+			).forEach(person -> log.info("Found <" + person + "> in the database."));
+		}
+	}
+}
+```
+
+O objeto jdbcTemplate é injetado para permitir a execução da consulta Sql que irá verificar os registros inseridos na base de dados após a execução do Job, indicado pelo status _BatchStatus.COMPLETED_. Outras ações poderiam ser configuradas em caso de falha na execução do Job, cujo status seria _BatchStatus.FAILED.
+
 ### Empacotando e executando a aplicação
 
 ### Customizando a aplicação
