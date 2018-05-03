@@ -386,6 +386,8 @@ Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos 
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
 * Criar um novo step para remover os dados da tabela _people_.
 
+### Utilização do [DTP Infra Batch](https://www-git.prevnet/framework-dataprev/dtp-infra-batch/wikis/home)
+
 ### Referências
 
 * [Spring Documentation](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/)
