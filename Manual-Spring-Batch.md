@@ -476,7 +476,15 @@ Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos 
 
 * Alterar o banco de HSQLDB para PostgreSql, realizando a persistência em disco.  
 
-1) Crie o banco de dados _testbatch_ utilizando o _pgadmin_
+1) Crie o banco de dados _testbatch_ utilizando o _pgadmin_ e execute o seguinte script:
+
+```sql
+CREATE TABLE people  (
+    person_id Bigserial PRIMARY KEY NOT NULL,
+    first_name VARCHAR(20),
+    last_name VARCHAR(20)
+);
+```
 
 2) Crie o arquivo _src/main/resources/application.properties_ com o seguinte conteúdo:
 
@@ -509,6 +517,7 @@ spring.datasource.platform=postgresql
     </dependencies>
 ```
 
+4) Compile, empacote e execute novamente a aplicação. 
 
 
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
