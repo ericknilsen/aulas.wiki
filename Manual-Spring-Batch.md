@@ -522,6 +522,57 @@ spring.datasource.platform=postgresql
 
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
 * Criar um novo step para remover os dados da tabela _people_.
+* Executar o Job via URL
+
+1) Inclua a seguinte linha no arquivo _application.properties_:
+
+```
+spring.batch.job.enabled=false
+```
+
+2) Crie a classe _src/main/java/hello/WebController.java_
+
+```java
+package hello;
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.batch.core.Job;
+import org.springframework.batch.core.JobParameters;
+import org.springframework.batch.core.JobParametersBuilder;
+import org.springframework.batch.core.launch.JobLauncher;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class WebController {
+	@Autowired
+	JobLauncher jobLauncher;
+
+	@Autowired
+	Job job;
+
+	@RequestMapping("/runjob")
+	public String handle() throws Exception {
+		Logger logger = LoggerFactory.getLogger(this.getClass());
+		try {
+			JobParameters jobParameters = new JobParametersBuilder().addLong("time", System.currentTimeMillis())
+					.toJobParameters();
+			jobLauncher.run(job, jobParameters);
+		} catch (Exception e) {
+			logger.info(e.getMessage());
+		}
+		return "Done! Check Console Window for more details";
+	}
+}
+```
+
+3) Compile, empacote e execute novamente a aplicação. 
+
+4) Abra o navegador e acesse o endereço [](http://localhost:8080/runjob)
+
+A mensagem _Done! Check Console Window for more details_ deverá surgir na página. Confira a execução do Job no console.
 
 ### Utilização do [DTP Infra Batch](https://www-git.prevnet/framework-dataprev/dtp-infra-batch/wikis/home)
 
