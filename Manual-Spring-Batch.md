@@ -570,7 +570,7 @@ public class WebController {
 
 3) Compile, empacote e execute novamente a aplicação. 
 
-4) Abra o navegador e acesse o endereço [](http://localhost:8080/runjob)
+4) Abra o navegador e acesse o endereço [http://localhost:8080/runjob](http://localhost:8080/runjob)
 
 A mensagem _Done! Check Console Window for more details_ deverá surgir na página. Confira a execução do Job no console.
 
