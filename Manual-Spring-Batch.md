@@ -521,7 +521,83 @@ spring.datasource.platform=postgresql
 
 
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
+
+1) Crie a tabela _new\_people_ no pgadmin:
+
+```sql
+CREATE TABLE new_people  (
+    person_id Bigserial PRIMARY KEY NOT NULL,
+    first_name VARCHAR(20),
+    last_name VARCHAR(20)
+);
+```
+
+2) Inclua os métodos abaixo na classe _BatchConfiguration_:
+
+```java
+    @Bean
+    public ItemReader<Person> reader2(DataSource dataSource) {
+        JdbcCursorItemReader<Person> databaseReader = new JdbcCursorItemReader<>();
+ 
+        databaseReader.setDataSource(dataSource);
+        databaseReader.setSql("SELECT * FROM people");
+        databaseReader.setRowMapper(new BeanPropertyRowMapper<>(Person.class));
+ 
+        return databaseReader;
+    }
+
+    @Bean
+    public JdbcBatchItemWriter<Person> writer2(DataSource dataSource) {
+
+        return new JdbcBatchItemWriterBuilder<Person>()
+            .itemSqlParameterSourceProvider(new BeanPropertyItemSqlParameterSourceProvider<>())
+            .sql("INSERT INTO new_people (first_name, last_name) VALUES (:firstName, :lastName)")
+            .dataSource(dataSource)
+            .build();
+    }
+
+    @Bean
+    public Step step2(JdbcBatchItemWriter<Person> writer2,DataSource dataSource) {
+        return stepBuilderFactory.get("step2")
+            .<Person, Person> chunk(10)
+            .reader(reader2(dataSource))            
+            .writer(writer2)
+            .build();
+    }
+```
+O novo step (step2) utilizará reader2 e writer2. O processor não é necessário e será omitido, pois não há processamento dos dados. Será necessário importar as classes abaixo, que serão utilizadas pelo reader para ler os dados da tabela no banco:
+
+```java
+import org.springframework.jdbc.core.BeanPropertyRowMapper;
+import org.springframework.batch.item.ItemReader;
+import org.springframework.batch.item.database.JdbcCursorItemReader;
+``` 
+
+3) Altere o método _importUserJob_ para
+
+```java
+    @Bean
+    public Job importUserJob(JobCompletionNotificationListener listener, Step step1, Step step2) {
+        return jobBuilderFactory.get("importUserJob")
+            .incrementer(new RunIdIncrementer())
+            .listener(listener)
+            //.flow(step1)            
+            .start(step1)
+            .next(step2)
+            //.end()
+            .build();
+    }
+```
+
+Repare que o método _flow_ é substituído por _start_, que permite a execução de vários Steps dentro do Job utilizando o método _next_.
+
+4) Compile, empacote e execute novamente a aplicação. 
+
+
+
 * Criar um novo step para remover os dados da tabela _people_.
+
+
 * Executar o Job via URL
 
 1) Inclua a seguinte linha no arquivo _application.properties_:
