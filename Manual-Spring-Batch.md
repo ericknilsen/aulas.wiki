@@ -478,7 +478,7 @@ Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos 
 
 1) Crie o banco de dados _testbatch_ utilizando o _pgadmin_
 
-1) Crie o arquivo _src/main/resources/application.properties_ com o seguinte conteúdo:
+2) Crie o arquivo _src/main/resources/application.properties_ com o seguinte conteúdo:
 
 ```
 spring.datasource.url=jdbc:postgresql://localhost:5432/testbatch
@@ -488,7 +488,7 @@ spring.datasource.password=postgres
 spring.datasource.platform=postgresql
 ```
 
-2) No arquivo _pom.xml_ atualize as dependências para:
+3) No arquivo _pom.xml_ atualize as dependências para:
 
 ```xml
     <dependencies>
@@ -506,9 +506,9 @@ spring.datasource.platform=postgresql
 			<artifactId>postgresql</artifactId>
 			<scope>runtime</scope>
 		</dependency>
-
     </dependencies>
 ```
+
 
 
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
