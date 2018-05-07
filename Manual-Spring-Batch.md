@@ -475,6 +475,45 @@ Found <firstName: JOHN, lastName: DOE> in the database.
 Até o momento utilizamos as configurações padronizadas do Spring Boot. Vamos realizar algumas alterações na configuração e no exemplo:
 
 * Alterar o banco de HSQLDB para PostgreSql, realizando a persistência em disco.  
+
+1) Crie o banco de dados _testbatch_ utilizando o _pgadmin_
+
+1) Crie o arquivo _src/main/resources/application.properties_ com o seguinte conteúdo:
+
+```
+spring.datasource.url=jdbc:postgresql://localhost:5432/testbatch
+spring.datasource.driver-class-name=org.postgresql.Driver
+spring.datasource.username=postgres
+spring.datasource.password=postgres
+spring.datasource.platform=postgresql
+```
+
+2) No arquivo _pom.xml_ acrescente as seguintes dependências
+
+```xml
+
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-jdbc</artifactId>
+</dependency>
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+
+<dependency>
+	<groupId>org.postgresql</groupId>
+	<artifactId>postgresql</artifactId>
+	<scope>runtime</scope>
+</dependency>
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-test</artifactId>
+	<scope>test</scope>
+</dependency>
+```
+
+
 * Criar um novo step para copiar os dados da tabela _people_ para a _new\_people_.
 * Criar um novo step para remover os dados da tabela _people_.
 
