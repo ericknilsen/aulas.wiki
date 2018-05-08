@@ -492,6 +492,7 @@ spring.datasource.driver-class-name=org.postgresql.Driver
 spring.datasource.username=postgres
 spring.datasource.password=postgres
 spring.datasource.platform=postgresql
+spring.batch.initialize-schema=always
 ```
 
 3) No arquivo _pom.xml_ atualize as dependências para:
