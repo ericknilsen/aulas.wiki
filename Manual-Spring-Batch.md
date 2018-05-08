@@ -654,6 +654,7 @@ A mensagem _Done! Check Console Window for more details_ deverá surgir na pági
 
 ### Referências
 
+* [Desenvolvendo Aplicações com Spring Batch](https://drive.google.com/file/d/10bEB7XwIrAVyWai4TfIGnAObvd3GBZpv/view?usp=sharing)
 * [Spring Documentation](https://docs.spring.io/spring-boot/docs/current-SNAPSHOT/reference/htmlsingle/)
 * [Maven Proxy Settings](https://maven.apache.org/settings.html)
 * [start-spring-batch](http://javasampleapproach.com/spring-framework/spring-boot/start-spring-batch-using-spring-boot)
