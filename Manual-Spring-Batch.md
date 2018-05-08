@@ -604,28 +604,6 @@ spring.batch.job.enabled=false
 2) Acrescente a dependência no _pom.xml_:
 
 ```xml
-
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
 <dependency>
 	<groupId>org.springframework.boot</groupId>
 	<artifactId>spring-boot-starter-web</artifactId>
@@ -633,7 +611,7 @@ spring.batch.job.enabled=false
 ```
 
 
-2) Crie a classe _src/main/java/hello/WebController.java_
+3) Crie a classe _src/main/java/hello/WebController.java_
 
 ```java
 package hello;
@@ -671,9 +649,9 @@ public class WebController {
 }
 ```
 
-3) Compile, empacote e execute novamente a aplicação. 
+4) Compile, empacote e execute novamente a aplicação. 
 
-4) Abra o navegador e acesse o endereço [http://localhost:8080/runjob](http://localhost:8080/runjob)
+5) Abra o navegador e acesse o endereço [http://localhost:8080/runjob](http://localhost:8080/runjob)
 
 A mensagem _Done! Check Console Window for more details_ deverá surgir na página. Confira a execução do Job no console.
 
