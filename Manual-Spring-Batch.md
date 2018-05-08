@@ -601,6 +601,38 @@ Repare que o método _flow_ é substituído por _start_, que permite a execuçã
 spring.batch.job.enabled=false
 ```
 
+2) Acrescente a dependência no _pom.xml_:
+
+```xml
+
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+<dependency>
+	<groupId>org.springframework.boot</groupId>
+	<artifactId>spring-boot-starter-web</artifactId>
+</dependency>
+```
+
+
 2) Crie a classe _src/main/java/hello/WebController.java_
 
 ```java
