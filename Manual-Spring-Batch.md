@@ -261,8 +261,6 @@ O _Processor_ é um componente que realiza a lógica de negócio para um _Step_.
 </job>
 ```
 
-A figura a seguir ilustra a os relacionamentos entre Job, Step e Processor:
-
 A lógica de negócio da classe _PersonItemProcessor_ consiste em transformar o objeto em outro com os dados em caixa alta.
 
 * Crie uma classe para configurar a execução do Job em _src/main/java/hello/BatchConfiguration.java_:
@@ -592,10 +590,6 @@ import org.springframework.batch.item.database.JdbcCursorItemReader;
 Repare que o método _flow_ é substituído por _start_, que permite a execução de vários Steps dentro do Job utilizando o método _next_.
 
 4) Compile, empacote e execute novamente a aplicação. 
-
-
-
-* Criar um novo step para remover os dados da tabela _people_.
 
 
 * Executar o Job via URL
