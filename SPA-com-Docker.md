@@ -8,7 +8,7 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 
 1) Instale o [Docker](https://docs.docker.com/install)
 
-2) [Baixe o repositório](em breve) com os arquivos de configuração do Docker
+2) [Baixe o repositório](https://github.com/ericknilsen/HandsOn/tree/master/docker/ambiente) com os arquivos de configuração do Docker
 
 3) Configure os containers
 
