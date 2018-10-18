@@ -13,6 +13,8 @@ O objetivo deste manual é descrever os passos para a criação de uma aplicaç�
 3) Configure os containers
 
 - Navegue para dentro do diretório _ambiente_
+- Dentro do arquivo _docker-compose.yml_, atualize o caminho do WildFly: 
+**/home/erick/Tools/wildfly-10.1.0.Final**/standalone/deployments:/opt/jboss/wildfly/standalone/deployments/
 - Inicialize os containers:
 ```shell
 $ sudo docker-compose up
