@@ -22,6 +22,8 @@ $ sudo docker-compose up
 ```
 - Configure o datasource
 ```shell
+$ wget https://jdbc.postgresql.org/download/postgresql-9.1-903.jdbc4.jar
+$ mv postgresql-9.1-903.jdbc4.jar /home/erick/Tools/wildfly-10.1.0.Final/standalone/deployments/postgresql.jar
 $ sudo docker-compose exec app /opt/jboss/wildfly/bin/jboss-cli.sh --connect controller=127.0.0.1
 $ module add --name=org.postgres --resources=/opt/jboss/wildfly/standalone/deployments/postgresql.jar --dependencies=javax.api,javax.transaction.api
 $ /subsystem=datasources/jdbc-driver=postgres:add(driver-name="postgres",driver-module-name="org.postgres",driver-class-name=org.postgresql.Driver)
