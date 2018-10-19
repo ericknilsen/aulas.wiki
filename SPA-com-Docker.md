@@ -36,7 +36,7 @@ $ sudo docker-compose exec app /opt/jboss/wildfly/bin/jboss-cli.sh --file=dbscri
 
 **Opcional**
 
-7) Use o PgAdmin para se conectar ao banco de dados do container
+6) Use o PgAdmin para se conectar ao banco de dados do container
 - Descubra o ip do container que hospeda o banco de dados:
 ```
 $ sudo docker network ls
@@ -51,4 +51,4 @@ $ sudo docker network inspect ambiente_banco
  "IPv4Address": "172.20.0.2/16",
 ...
 ```
-8) Utilize o endereço IP de saída como valor do host nos dados da conexão
+7) Utilize o endereço IP de saída como valor do host nos dados da conexão
